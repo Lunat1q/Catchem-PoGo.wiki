@@ -2,7 +2,7 @@
 ***Q : I can spin pokestops but pokemons flee, what should I do?***  
 A : It's a new kind of ban introduced by niantic, at the moment we don't any solution if not waiting for 24+ hours and let it solve by itself.  
 
-***Q : I get "No usable PokeStops found in your area. Is your maximum distance too small?" error but I'm sure there are some, why is this happening?***  
+***Q : I keep getting the "No usable PokeStops found in your area. Is your maximum distance too small?" error but I'm sure there are some, why is this happening?***  
 A : Your IP was banned, if you don't have a static one just restart your modem, otherwise you will need a proxy/vpn to make the bot work.  
   
 #Operation
