@@ -1,1 +1,1 @@
-
+Wlcome to the Chatchem-PoGo Wiki! First of all visit our [FAQ](https://github.com/Lunat1q/Catchem-PoGo/wiki/FAQ) section!
