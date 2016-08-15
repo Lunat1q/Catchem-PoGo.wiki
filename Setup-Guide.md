@@ -1,5 +1,5 @@
 ## Installing Bot:  
-* [Download Latest Release of Bot](https://github.com/Lunat1q/Catchem-PoGo/releases/download/v1.3.0/Catchem_v1.3.0.1.7z)  
+* [Download Latest Release of Bot](https://github.com/Lunat1q/Catchem-PoGo/releases/download/v1.3.2/Catchem_v1.3.2.1.7z)  
 * Extract the Archive, you may need to install a program such as [WinRAR](http://www.rarlab.com) or [7-zip](http://www.7-zip.org/download.html).  
 * Launch "Catchem.exe"  
 
