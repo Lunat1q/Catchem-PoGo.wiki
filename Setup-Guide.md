@@ -1,1 +1,34 @@
-Page currently under Development
+# Setup Guide
+
+## Getting Started: Adding a New Bot  
+To get started, create a new bot by clicking the "ADD NEW BOT" Button in the menu in the top left hand side of the application.
+![](http://i.imgur.com/411RFVu.png)
+You will then see a pop-up that asks for a profile name, enter a name for this bot, then click yes to create the bot. (Note: This does not have to be your Pokemon account name!)  
+
+Once you have done this, you should see the bot instance in the left hand side of the program, click on this to access this bots settings.
+![](http://i.imgur.com/UeWmjMO.png)
+
+
+***
+
+## Account Setup
+The account Settings for the bot is where you enter your login credentials for the bot
+![](http://i.imgur.com/hIhF9Ja.png)
+* **Auth Type:** This is where you select your Pokemon Go account type, Google or PTC.  
+* **Login:** This is where you enter your PTC user name or Google account Email, depending on which type of account you have.  
+* **Password:** This is where you enter your PTC or Google Password for your Account.  
+
+## Pokemon Settings
+This is where you can change most of the general settings for the bot.
+![](http://i.imgur.com/STX4pBZ.png)
+* **Auto Level Pokemon:** When checked, the bot will automatically level up/upgrade your Pokemon if the other settings conditions are met.  
+* **Evolve all Pokemon above IV:** When checked, this will evolve all Pokemon if the other settings conditions are met.
+* **Evolve IV value:** This is the Minimum IV value that the bot will evolve all Pokemon above this IV, if you have sufficient candies.  
+* **Evolve all Pokemon with enough Candy:** When checked the bot will evolve all Pokemon if there is sufficient candy.  
+* **Keep Min CP:**  This setting sets the minimum CP for Pokemon to keep, All Pokemon below this CP will be Transfered.
+* **Keep Min Duplicate:** This setting sets the minimum duplicate Pokemon to Keep, the bot will keep at least the set amount of the same Pokemon and transfer the rest.  
+* **Keep Min IV %:**   This setting sets the minimum IV percentage for the Pokemon to keep, all Pokemon below this will be transferred if the other conditions are met.
+* **Poke balls/Pokemon:**  This setting sets the maximum amount of poke balls to use when trying to catch a Pokemon, if the maximum is met it will stop trying to capture it.
+
+
+
