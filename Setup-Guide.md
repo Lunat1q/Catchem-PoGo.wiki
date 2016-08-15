@@ -46,8 +46,8 @@ This is where you can change most of the general settings for the bot.
 * **Transfer Duplicate Pokemon:** This setting when checked will transfer duplicate Pokemon when the criteria is met.         
 
 ## Catch Settings
-This is where you can configure settings for catching Pokemon
-![](http://i.imgur.com/NkZ5qXv.png)
+This is where you can configure settings for catching Pokemon  
+![](http://i.imgur.com/NkZ5qXv.png)  
 * **Master Ball Below Catch Probability:** If Pokemon catch probability is below this value, use a Master ball.  
 * **Great Ball Below Catch Probability:** If Pokemon catch probability is below this value, use a Great ball.  
 * **Ultra Ball Below Catch Probability:** If Pokemon catch probability is below this value, use a Ultra ball.  
