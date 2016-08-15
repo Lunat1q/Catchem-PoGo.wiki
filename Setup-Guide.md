@@ -29,6 +29,18 @@ This is where you can change most of the general settings for the bot.
 * **Keep Min Duplicate:** This setting sets the minimum duplicate Pokemon to Keep, the bot will keep at least the set amount of the same Pokemon and transfer the rest.  
 * **Keep Min IV %:**   This setting sets the minimum IV percentage for the Pokemon to keep, all Pokemon below this will be transferred if the other conditions are met.
 * **Poke balls/Pokemon:**  This setting sets the maximum amount of poke balls to use when trying to catch a Pokemon, if the maximum is met it will stop trying to capture it.
+* **Keep Pokemon that can Evolve:** This setting will not transfer any Pokemon that can evolve.
+* **Prioritize IV over CP:** This setting will determine if the bot will prefer CP or IV when transferring.
+* **Rename only above IV:** This setting will only rename Pokemon that have a IV higher than that set, also it will only rename if "rename Pokemon" is checked.
+* **Rename Pokemon:** When checked, the bot will rename Pokemon according to the template.
+* **Rename Template:**  This is the renaming template for the "Rename Pokemon" the default will give the output "Pokemon name_IV" eg. "Squirtle_70". Where {1} is the Pokemon's Name and {0} is the IV Percentage.
+* **Upgrade Pokemon CP Min:** This setting will change the minimum CP required for the bot to upgrade the Pokemon.  
+* **Upgrade IV Min:**  This setting will change the minimum IV required for the bot to upgrade the Pokemon.
+* **Use lucky eggs while evolving:** when checked setting will use Lucky Eggs when evolving.
+* **Lucky eggs Min Pokemon:** This setting sets the minimum Pokemon required to use a lucky egg when evolving.
+* **Use Egg Incubators:**  when checked this setting will allow the bot to use egg incubators.
+* **Always prefer long distance egg:**  This setting will priorities higher Distance eggs over lower distance eggs when enabled.
+* **Transfer Duplicate Pokemon:** This setting when checked will transfer duplicate Pokemon when the criteria is met.         
 
 
 
