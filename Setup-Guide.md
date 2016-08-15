@@ -66,12 +66,20 @@ This is where you can configure settings for catching Pokemon
 ## Item Settings
 This is where you can configure settings for Items.   
 ![](http://i.imgur.com/0aWYbll.png)  
-
+* **Amount of Poke balls to keep:** This value will be the total amount of poke balls the bot will keep when recycling inventory.    
+* **Amount of Potions to keep:** This value will be the total amount of Potions the bot will keep when recycling inventory.   
+* **Amount of Revives to keep:** This value will be the total amount of Revives the bot will keep when recycling inventory.    
+* **Amount of Berries to keep:** This value will be the total amount of Berries the bot will keep when recycling inventory.    
+* **Recycle at usage Percentage:** This is the percentage at which if enabled the bot will recycle the items in your inventory.
+* **Translation language code:** This is for changing the language, leave at default "en" for English. 
 
 ## Proxy Settings
 This is where you can configure your proxy settings for the bot to use.    
 ![](http://i.imgur.com/McrhgOM.png)  
-
+* **UseProxy:** Enables or Disables the use of a proxy server.
+* **Login:** User name for the proxy, If not required leave blank.
+* **Password:** Password for the proxy, If not required leave blank.
+* **Host:Port :** This is where you enter the proxy server IP or Web address provided (eg. 209.165.25.4:8080 or 
 
 ## Navigation/Location Settings
 This is where you can configure settings for Location and Navigation.   
