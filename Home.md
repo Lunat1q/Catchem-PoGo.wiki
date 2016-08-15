@@ -1,5 +1,5 @@
 
-# Welcome to the Chatchem-PoGo Wiki!
+# Welcome to the Catchem-PoGo Wiki!
 ### Please view our setup guide and FAQ before asking for Help!
 ### Useful Links:
 *   [Join our Discord Server](https://discord.gg/pPwxX8Q)  
