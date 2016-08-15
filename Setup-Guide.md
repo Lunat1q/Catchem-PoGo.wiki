@@ -43,13 +43,20 @@ This is where you can change most of the general settings for the bot.
 * **Transfer Duplicate Pokemon:** This setting when checked will transfer duplicate Pokemon when the criteria is met.         
 
 ## Catch Settings
-This is where you can configure settings for catching pokemon
+This is where you can configure settings for catching Pokemon
 ![](http://i.imgur.com/NkZ5qXv.png)
-* **Master Ball Below Catch Probability:** If Pokemon catch probability is below this value, use a Master ball.
-* **Master Ball Below Catch Probability:**
-* **Master Ball Below Catch Probability:**
-* **Master Ball Below Catch Probability:**
-* **Master Ball Below Catch Probability:**
-* **Master Ball Below Catch Probability:**
-* **Master Ball Below Catch Probability:**
+* **Master Ball Below Catch Probability:** If Pokemon catch probability is below this value, use a Master ball.  
+* **Great Ball Below Catch Probability:** If Pokemon catch probability is below this value, use a Great ball.  
+* **Ultra Ball Below Catch Probability:** If Pokemon catch probability is below this value, use a Ultra ball.  
+* **Humanize throws:** If you want to make catching Pokemon look like a human is throwing enable this.  
+* **Throw Accuracy Min:** Minimum throw accuracy.  
+* **Throw Accuracy Max:** Maximum throw accuracy.  
+* **Throw Spin Frequency:** How often should we spin the poke ball before throwing.  
+* **Use Pokemon To Not Catch Filter:** If there are specific Pokemon that you don't want to catch, enable this and add Pokemon name to the list to ignore from catching.  
+* **Use Ultra Ball Above IV:** If Pokemon's IV is above this amount use a Ultra ball.  
+* **Use Great Ball Above IV:** If Pokemon's IV is above this amount use a Great ball.  
+* **Use Berry Min CP:** If Pokemon CP is higher than this value, use a berry before throwing a ball to catch it.  
+* **Use Berry Min IV:** If Pokemon IV is higher than this value, use a berry before throwing a ball to catch it.  
+* **Use Berry below Catch Probability :** If Pokemon catch probability is below this value, use a berry before throwing a ball to catch it.  
+* **Catch Wild Pokemon :** If you want to catch wild Pokemon enable this.  
 
