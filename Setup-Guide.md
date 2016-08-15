@@ -42,5 +42,14 @@ This is where you can change most of the general settings for the bot.
 * **Always prefer long distance egg:**  This setting will priorities higher Distance eggs over lower distance eggs when enabled.
 * **Transfer Duplicate Pokemon:** This setting when checked will transfer duplicate Pokemon when the criteria is met.         
 
-
+## Catch Settings
+This is where you can configure settings for catching pokemon
+![](http://i.imgur.com/NkZ5qXv.png)
+* **Master Ball Below Catch Probability:** If Pokemon catch probability is below this value, use a Master ball.
+* **Master Ball Below Catch Probability:**
+* **Master Ball Below Catch Probability:**
+* **Master Ball Below Catch Probability:**
+* **Master Ball Below Catch Probability:**
+* **Master Ball Below Catch Probability:**
+* **Master Ball Below Catch Probability:**
 
