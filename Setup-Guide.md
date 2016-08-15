@@ -5,7 +5,7 @@
 
 ## Getting Started: Adding a New Bot  
 To get started, create a new bot by clicking the "ADD NEW BOT" Button in the menu in the top left hand side of the application.
-![](http://i.imgur.com/411RFVu.png)
+![test123](http://i.imgur.com/411RFVu.png)
 You will then see a pop-up that asks for a profile name, enter a name for this bot, then click yes to create the bot. (Note: This does not have to be your Pokemon account name!)  
 
 Once you have done this, you should see the bot instance in the left hand side of the program, click on this to access this bots settings.
