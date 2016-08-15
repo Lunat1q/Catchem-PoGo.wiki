@@ -98,7 +98,7 @@ This is where you can configure the bots for Delay Settings.
 
 ## Sniping Settings
 This is where you can configure Sniping with the bot (CURRENTLY DISABLED) 
-![](http://i.imgur.com/kzDRhrv.png)
+![](http://i.imgur.com/kzDRhrv.png)  
 **PLEASE DO NOT MESSAGE OR MAKE ISSUE ON GITHUB OVER SNIPING AS IT IS NOT IMPLEMENTED ATM!**
 
 ## Saving Configuration
