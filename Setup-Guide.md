@@ -47,7 +47,7 @@ This is where you can change most of the general settings for the bot.
 
 ## Catch Settings
 This is where you can configure settings for catching Pokemon  
-![](http://i.imgur.com/NkZ5qXv.png)  
+![](http://i.imgur.com/OvbACSP.png)  
 * **Master Ball Below Catch Probability:** If Pokemon catch probability is below this value, use a Master ball.  
 * **Great Ball Below Catch Probability:** If Pokemon catch probability is below this value, use a Great ball.  
 * **Ultra Ball Below Catch Probability:** If Pokemon catch probability is below this value, use a Ultra ball.  
