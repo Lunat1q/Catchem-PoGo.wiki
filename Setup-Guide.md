@@ -79,7 +79,7 @@ This is where you can configure your proxy settings for the bot to use.
 * **UseProxy:** Enables or Disables the use of a proxy server.
 * **Login:** User name for the proxy, If not required leave blank.
 * **Password:** Password for the proxy, If not required leave blank.
-* **Host:Port :** This is where you enter the proxy server IP or Web address provided (eg. 209.165.25.4:8080 or 
+* **Host:Port :** This is where you enter the proxy server IP or Web address provided (eg. 209.165.25.4:8080 or myProxy.com:8080)
 
 ## Navigation/Location Settings
 This is where you can configure settings for Location and Navigation.   
