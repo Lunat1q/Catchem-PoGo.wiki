@@ -1,4 +1,4 @@
-#BAN
+#Ban
 ***Q : I can spin pokestops but pokemons flee, what should I do?***  
 A : It's a new kind of ban introduced by niantic, at the moment we don't any solution if not waiting for 24+ hours and let it solve by itself.  
 
