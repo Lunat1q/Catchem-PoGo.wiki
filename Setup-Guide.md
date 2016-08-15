@@ -5,7 +5,7 @@
 
 ## Getting Started: Adding a New Bot  
 To get started, create a new bot by clicking the "ADD NEW BOT" Button in the menu in the top left hand side of the application.
-![test123](http://i.imgur.com/411RFVu.png)
+![](http://i.imgur.com/411RFVu.png)
 You will then see a pop-up that asks for a profile name, enter a name for this bot, then click yes to create the bot. (Note: This does not have to be your Pokemon account name!)  
 
 Once you have done this, you should see the bot instance in the left hand side of the program, click on this to access this bots settings.
@@ -62,4 +62,38 @@ This is where you can configure settings for catching Pokemon
 * **Use Berry Min IV:** If Pokemon IV is higher than this value, use a berry before throwing a ball to catch it.  
 * **Use Berry below Catch Probability :** If Pokemon catch probability is below this value, use a berry before throwing a ball to catch it.  
 * **Catch Wild Pokemon :** If you want to catch wild Pokemon enable this.  
+
+## Item Settings
+This is where you can configure settings for Items.   
+![](http://i.imgur.com/0aWYbll.png)  
+
+
+## Proxy Settings
+This is where you can configure your proxy settings for the bot to use.    
+![](http://i.imgur.com/McrhgOM.png)  
+
+
+## Navigation/Location Settings
+This is where you can configure settings for Location and Navigation.   
+![](http://i.imgur.com/BDx9h1V.png)  
+
+
+## Device Info Settings
+This is where you can configure settings for Device Information.   
+![](http://i.imgur.com/W2IWNq1.png)
+
+
+## Delay Settings
+This is where you can configure the bots for Delay Settings. 
+![](http://i.imgur.com/CZC4eYh.png)
+
+
+## Sniping Settings
+This is where you can configure Sniping with the bot (CURRENTLY DISABLED) 
+![](http://i.imgur.com/kzDRhrv.png)
+
+
+## Saving Configuration
+Finally after you have configured your bot, dont forget to click the save button to save your config. 
+![](http://i.imgur.com/P86jrMo.png)
 
