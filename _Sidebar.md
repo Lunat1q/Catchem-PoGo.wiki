@@ -1,1 +1,0 @@
-[![Join our Discord Server](https://discordapp.com/api/guilds/212977806819196938/widget.png?style=banner2)](https://discord.gg/pPwxX8Q) 
