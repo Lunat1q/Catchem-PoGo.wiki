@@ -10,7 +10,7 @@ A : It's a new kind of ban introduced by niantic, at the moment we don't any sol
 ***Q : I keep getting the "No usable PokeStops found in your area. Is your maximum distance too small?" error but I'm sure there are some, why is this happening?***  
 A : It could be due to 2 reasons :  
 1)Your IP was banned, if you don't have a static one just restart your modem, otherwise you will need a proxy/vpn to make the bot work.  
-2)You altitude is probably wrong configured
+2)You altitude is wrong configured.
 
 
 
