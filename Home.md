@@ -1,6 +1,6 @@
 
 # Welcome to the Catchem-PoGo Wiki!
-![](http://i.imgur.com/e0TTluy.png)
+![](http://i.imgur.com/YY2aRLV.png)
 ### Please view our setup guide and FAQ before asking for Help!
 ### Useful Links:  
 
