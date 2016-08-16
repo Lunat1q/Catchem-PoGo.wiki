@@ -1,1 +1,0 @@
-This project is for educational purposes only! We are not affiliated in any way with Niantic or have anything to do with Pokemon and the Pokemon company.
