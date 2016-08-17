@@ -82,7 +82,7 @@ This is where you can configure your proxy settings for the bot to use.
 * **Host:Port :** This is where you enter the proxy server IP or Web address provided (eg. 209.165.25.4:8080 or myProxy.com:8080)
 
 ## Navigation/Location Settings
-This is where you can configure settings for Location and Navigation.   
+This is where you can configure settings for Location and Navigation. (Currently Outdated, Stay tuned for an updated guide)
 ![](http://i.imgur.com/BDx9h1V.png)  
 
 
