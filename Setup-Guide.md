@@ -1,5 +1,5 @@
 ## Installing Bot:  
-* [Download Latest Release of Bot](https://github.com/Lunat1q/Catchem-PoGo/releases/download/v1.3.5/Catchem_v1.3.5.0.7z)  
+* [Download Latest Release of Bot](https://github.com/Lunat1q/Catchem-PoGo/releases/download/v1.4.0/Catchem_v1.4.0.0.7z)  
 * Extract the Archive, you may need to install a program such as [WinRAR](http://www.rarlab.com) or [7-zip](http://www.7-zip.org/download.html).  
 * Launch "Catchem.exe"  
 
@@ -104,4 +104,3 @@ This is where you can configure Sniping with the bot (CURRENTLY DISABLED)
 ## Saving Configuration
 Finally after you have configured your bot, dont forget to click the save button to save your config. 
 ![](http://i.imgur.com/P86jrMo.png)
-
