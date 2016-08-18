@@ -83,6 +83,7 @@ This is where you can configure your proxy settings for the bot to use.
 
 ## Navigation/Location Settings
 This is where you can configure settings for Location and Navigation. (Stay tuned for an updated guide)
+
 ![](http://i.imgur.com/852mtxG.png)  
 
 
