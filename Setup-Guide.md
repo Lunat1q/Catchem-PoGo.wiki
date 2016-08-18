@@ -100,6 +100,7 @@ This is where you can configure settings for Location and Navigation. (Stay tune
 2. Sign in with your GitHub account. If you have not done this before, you need to agree to the terms first.
 3. Create a new key for **Elevation service**, and optionally, give it a name.
 4. Copy the key into the bot)
+
 * **Use OpenLS Routing:** Is an alternative Routing service (The bot already have one built in **warning** OpenLS is very unstable)
 
 ## Device Info Settings
