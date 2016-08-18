@@ -4,11 +4,11 @@
 * Launch "Catchem.exe"  
 
 ## Getting Started: Adding a New Bot  
-To get started, create a new bot by clicking the "ADD NEW BOT" Button in the menu in the top left hand side of the application.
+To get started, create a new bot by clicking the "ADD NEW BOT" Button in the menu in the top left-hand side of the application.
 ![](http://i.imgur.com/411RFVu.png)
 You will then see a pop-up that asks for a profile name, enter a name for this bot, then click yes to create the bot. (Note: This does not have to be your Pokemon account name!)  
 
-Once you have done this, you should see the bot instance in the left hand side of the program, click on this to access this bots settings.
+Once you have done this, you should see the bot instance on the left-hand side of the program, click on this to access this bots settings page.
 ![](http://i.imgur.com/UeWmjMO.png)
 
 
@@ -18,7 +18,7 @@ Once you have done this, you should see the bot instance in the left hand side o
 The account Settings for the bot is where you enter your login credentials for the bot
 ![](http://i.imgur.com/hIhF9Ja.png)
 * **Auth Type:** This is where you select your Pokemon Go account type, Google or PTC.  
-* **Login:** This is where you enter your PTC user name or Google account Email, depending on which type of account you have.  
+* **Login:** This is where you enter your PTC username or Google account Email, depending on which type of account you have.  
 * **Password:** This is where you enter your PTC or Google Password for your Account.  
 
 ## Pokemon Settings
@@ -28,13 +28,13 @@ This is where you can change most of the general settings for the bot.
 * **Evolve all Pokemon above IV:** When checked, this will evolve all Pokemon if the other settings conditions are met.
 * **Evolve IV value:** This is the Minimum IV value that the bot will evolve all Pokemon above this IV, if you have sufficient candies.  
 * **Evolve all Pokemon with enough Candy:** When checked the bot will evolve all Pokemon if there is sufficient candy.  
-* **Keep Min CP:**  This setting sets the minimum CP for Pokemon to keep, All Pokemon below this CP will be Transfered.
+* **Keep Min CP:**  This setting sets the minimum CP for Pokemon to keep, All Pokemon below this CP will be Transferred.
 * **Keep Min Duplicate:** This setting sets the minimum duplicate Pokemon to Keep, the bot will keep at least the set amount of the same Pokemon and transfer the rest.  
 * **Keep Min IV %:**   This setting sets the minimum IV percentage for the Pokemon to keep, all Pokemon below this will be transferred if the other conditions are met.
 * **Poke balls/Pokemon:**  This setting sets the maximum amount of poke balls to use when trying to catch a Pokemon, if the maximum is met it will stop trying to capture it.
 * **Keep Pokemon that can Evolve:** This setting will not transfer any Pokemon that can evolve.
 * **Prioritize IV over CP:** This setting will determine if the bot will prefer CP or IV when transferring.
-* **Rename only above IV:** This setting will only rename Pokemon that have a IV higher than that set, also it will only rename if "rename Pokemon" is checked.
+* **Rename only above IV:** This setting will only rename Pokemon that has an IV higher than that set, also it will only rename if "rename Pokemon" is checked.
 * **Rename Pokemon:** When checked, the bot will rename Pokemon according to the template.
 * **Rename Template:**  This is the renaming template for the "Rename Pokemon" the default will give the output "Pokemon name_IV" eg. "Squirtle_70". Where {1} is the Pokemon's Name and {0} is the IV Percentage.
 * **Upgrade Pokemon CP Min:** This setting will change the minimum CP required for the bot to upgrade the Pokemon.  
@@ -43,21 +43,21 @@ This is where you can change most of the general settings for the bot.
 * **Lucky eggs Min Pokemon:** This setting sets the minimum Pokemon required to use a lucky egg when evolving.
 * **Use Egg Incubators:**  when checked this setting will allow the bot to use egg incubators.
 * **Always prefer long distance egg:**  This setting will priorities higher Distance eggs over lower distance eggs when enabled.
-* **Transfer Duplicate Pokemon:** This setting when checked will transfer duplicate Pokemon when the criteria is met.         
+* **Transfer Duplicate Pokemon:** This setting when checked will transfer duplicate Pokemon when the criteria are met.         
 
 ## Catch Settings
 This is where you can configure settings for catching Pokemon  
 ![](http://i.imgur.com/OvbACSP.png)  
 * **Master Ball Below Catch Probability:** If Pokemon catch probability is below this value, use a Master ball.  
 * **Great Ball Below Catch Probability:** If Pokemon catch probability is below this value, use a Great ball.  
-* **Ultra Ball Below Catch Probability:** If Pokemon catch probability is below this value, use a Ultra ball.  
+* **Ultra Ball Below Catch Probability:** If Pokemon catch probability is below this value, use an Ultra ball.  
 * **Humanize throws:** If you want to make catching Pokemon look like a human is throwing enable this.  
 * **Throw Accuracy Min:** Minimum throw accuracy.  
 * **Throw Accuracy Max:** Maximum throw accuracy.  
 * **Throw Spin Frequency:** How often should we spin the poke ball before throwing.  
 * **Use Pokemon To Not Catch Filter:** If there are specific Pokemon that you don't want to catch, enable this and add Pokemon name to the list to ignore from catching.  
-* **Use Ultra Ball Above IV:** If Pokemon's IV is above this amount use a Ultra ball.  
-* **Use Great Ball Above IV:** If Pokemon's IV is above this amount use a Great ball.  
+* **Use Ultra Ball Above IV:** If Pokemon's IV is above this amount uses an Ultra ball.  
+* **Use Great Ball Above IV:** If Pokemon's IV is above this amount uses a Great ball.  
 * **Use Berry Min CP:** If Pokemon CP is higher than this value, use a berry before throwing a ball to catch it.  
 * **Use Berry Min IV:** If Pokemon IV is higher than this value, use a berry before throwing a ball to catch it.  
 * **Use Berry below Catch Probability :** If Pokemon catch probability is below this value, use a berry before throwing a ball to catch it.  
@@ -77,13 +77,13 @@ This is where you can configure settings for Items.
 This is where you can configure your proxy settings for the bot to use.    
 ![](http://i.imgur.com/McrhgOM.png)  
 * **UseProxy:** Enables or Disables the use of a proxy server.
-* **Login:** User name for the proxy, If not required leave blank.
+* **Login:** Username for the proxy, If not required leave blank.
 * **Password:** Password for the proxy, If not required leave blank.
 * **Host:Port :** This is where you enter the proxy server IP or Web address provided (eg. 209.165.25.4:8080 or myProxy.com:8080)
 
 ## Navigation/Location Settings
-This is where you can configure settings for Location and Navigation. (Currently Outdated, Stay tuned for an updated guide)
-![](http://i.imgur.com/BDx9h1V.png)  
+This is where you can configure settings for Location and Navigation. (Stay tuned for an updated guide)
+![](http://i.imgur.com/852mtxG.png)  
 
 
 ## Device Info Settings
@@ -102,5 +102,5 @@ This is where you can configure Sniping with the bot (CURRENTLY DISABLED)
 **PLEASE DO NOT MESSAGE OR MAKE ISSUE ON GITHUB OVER SNIPING AS IT IS NOT IMPLEMENTED CURRENTLY!**
 
 ## Saving Configuration
-Finally after you have configured your bot, dont forget to click the save button to save your config. 
+Finally, after you have configured your bot, don't forget to click the save button to save your config. 
 ![](http://i.imgur.com/P86jrMo.png)
