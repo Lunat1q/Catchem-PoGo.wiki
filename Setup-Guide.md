@@ -85,7 +85,22 @@ This is where you can configure your proxy settings for the bot to use.
 This is where you can configure settings for Location and Navigation. (Stay tuned for an updated guide)
 
 ![](http://i.imgur.com/852mtxG.png)  
+* **Altitude Current:** The current Altitude of the bot.
+* **Altitude Min/Max:** Minumum and maximum altitude allowed by the bot.
+* **Latitude/Longitude:** Is a geographic coordinate system. (To find lat & long coordinates use sites like http://www.latlong.net)
+* **Teleport:** Teleports between Pokestops instead of walking.
+* **Max Spawn Location Offset:** Offset used so the bot doesn't spawn at the exact same location every time. 
+* **Max Travel Distance In Meters:** Maximum distance the bot is allowed to travel. (eg. Max value set to 100 and next pokestop is 105m away the bot won't go)
+* **Walking speed Min/Max:** The minimum and maximum speed in km/h the bot is allowed.
+* **Use Human Pathing:** Fuzzy the path to the next target to simulate human walking.
+* **Use Mapzen Api Elevation:** Used to get a more accurate altitude for the bot 
+(To use the Mapzen Elevation service, you must first get a developer API key. Sign in at https://mapzen.com/developers to create and manage your API keys.
 
+1. Go to https://mapzen.com/developers.
+2. Sign in with your GitHub account. If you have not done this before, you need to agree to the terms first.
+3. Create a new key for **Elevation service**, and optionally, give it a name.
+4. Copy the key into the bot)
+* **Use OpenLS Routing:** Is an alternative Routing service (The bot already have one built in **warning** OpenLS is very unstable)
 
 ## Device Info Settings
 This is where you can configure settings for Device Information.   
