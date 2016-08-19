@@ -1,1 +1,0 @@
-#1 When bot pauses because you reached pokemon/pokestops per hour, you can set a new initial location just by double clicking on the map. (You will see trainer moving, and when the bot restarts that is going to be the new initial position).
