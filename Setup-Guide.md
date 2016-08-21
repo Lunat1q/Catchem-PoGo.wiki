@@ -89,6 +89,7 @@ This is where you can configure settings for Location and Navigation. (Stay tune
 * **Altitude Min/Max:** Minumum and maximum altitude allowed by the bot.
 * **Latitude/Longitude:** Is a geographic coordinate system. (To find lat & long coordinates use sites like http://www.latlong.net)
 * **Teleport:** Teleports between Pokestops instead of walking.
+* **Discovery pathing:** Starts to discover locations around, most optimized pathing at the momment, **WILL IGNORE MAX DISTANCE**
 * **Max Spawn Location Offset:** Offset used so the bot doesn't spawn at the exact same location every time. 
 * **Max Travel Distance In Meters:** Maximum distance the bot is allowed to travel. (eg. Max value set to 100 and next pokestop is 105m away the bot won't go)
 * **Walking speed Min/Max:** The minimum and maximum speed in km/h the bot is allowed.
