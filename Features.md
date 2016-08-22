@@ -1,6 +1,13 @@
 \#1 When bot pauses because you reached pokemon/pokestop limit per hour, you can set a new initial location just by double clicking on the map. (You will see trainer moving, and when the bot restarts that is going to be the new initial position).
 
-\#2 MapzenAPI vs OpenLS :  
+\#2 MapzenAPI
 MapzenAPI required to receive proper Altitude for Lat, Long pair. If you will not do it, Altitude will be randomized. To get a key visit https://mapzen.com/documentation/search/api-keys-rate-limits/. You will need a GitHub account then you will be able to receive an "Elevation API key".  
 
-OpenLS - if checked, MobBot routing AND Mapzen will be disabled, bot will try to get route and altitude from Openrouteservice (OpenLS), but it's hightly unstable.
+<h3>How-To use Google Directions API</h3>
+Here is the link to dev console: https://console.developers.google.com/projectselector/apis/enabled
+Guide: https://developers.google.com/maps/documentation/javascript/directions
+Key type: server
+At the start bot select 20 pokestops to build a route from, he send request to build a route trough them to Google Directions API, then he starts to move through it.
+20 pokestops is being selected in case to reduce API key usage, which is limited up to 2500 requests per day.
+<br><b>Green line</b> on the map - pokestops to optimize, in the order
+<br><b>Red line</b> - route from Google Directions API
