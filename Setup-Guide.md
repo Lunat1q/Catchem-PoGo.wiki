@@ -1,5 +1,5 @@
 ## Installing Bot:  
-* [Download Latest Release of Bot](https://github.com/Lunat1q/Catchem-PoGo/releases/download/v1.4.2.0/Catchem_v1.4.2.0_.7z)  
+* [Download Latest Release of Bot](https://github.com/Lunat1q/Catchem-PoGo/releases/latest)  
 * Extract the Archive, you may need to install a program such as [WinRAR](http://www.rarlab.com) or [7-zip](http://www.7-zip.org/download.html).  
 * Launch "Catchem.exe"  
 
@@ -102,7 +102,14 @@ This is where you can configure settings for Location and Navigation. (Stay tune
 3. Create a new key for **Elevation service**, and optionally, give it a name.
 4. Copy the key into the bot)
 
-* **Use OpenLS Routing:** Is an alternative Routing service (The bot already have one built in **warning** OpenLS is very unstable)
+<h4>How-To use Google Directions API</h4>
+Here is the link to dev console: https://console.developers.google.com/projectselector/apis/enabled
+Guide: https://developers.google.com/maps/documentation/javascript/directions
+Key type: server
+At the start bot select 20 pokestops to build a route from, he send request to build a route trough them to Google Directions API, then he starts to move through it.
+20 pokestops is being selected in case to reduce API key usage, which is limited up to 2500 requests per day.
+<br><b>Green line</b> on the map - pokestops to optimize, in the order
+<br><b>Red line</b> - route from Google Directions API
 
 ## Device Info Settings
 This is where you can configure settings for Device Information.   
