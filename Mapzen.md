@@ -1,4 +1,3 @@
-# Mapzen Setup  
 ### What is mapzen?  
 Mapzen is an API used in the bot for gathering the required Altitude data.  
 
