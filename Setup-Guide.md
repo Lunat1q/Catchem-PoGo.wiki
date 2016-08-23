@@ -102,30 +102,16 @@ This is where you can configure settings for Location and Navigation. (Stay tune
 * **Walking speed Min/Max:** The minimum and maximum speed in km/h the bot is allowed.
 * **Use Human Pathing:** Fuzzy the path to the next target to simulate human walking.
 * **Use Mapzen Api Elevation:** Used to get a more accurate altitude for the bot 
-(To use the Mapzen Elevation service, you must first get a developer API key. Sign in at https://mapzen.com/developers to create and manage your API keys.
 
-1. Go to https://mapzen.com/developers.
-2. Sign in with your GitHub account. If you have not done this before, you need to agree to the terms first.
-3. Create a new key for **Elevation service**, and optionally, give it a name.
-4. Copy the key into the bot)
-
-<h4>How-To use Google Directions API</h4>
-Here is the link to dev console: https://console.developers.google.com/projectselector/apis/enabled
-Guide: https://developers.google.com/maps/documentation/javascript/directions
-Key type: server
-At the start bot select 20 pokestops to build a route from, he send request to build a route trough them to Google Directions API, then he starts to move through it.
-20 pokestops is being selected in case to reduce API key usage, which is limited up to 2500 requests per day.
-<br><b>Green line</b> on the map - pokestops to optimize, in the order
-<br><b>Red line</b> - route from Google Directions API
 
 ## Device Info Settings
 This is where you can configure settings for Device Information.   
-![](http://i.imgur.com/W2IWNq1.png)
+![](http://i.imgur.com/W2IWNq1.png)  
+  
 
-
-## Delay Settings
-This is where you can configure the bots for Delay Settings. 
-![](http://i.imgur.com/CZC4eYh.png)
+## Delay Settings  
+This is where you can configure the bots for Delay Settings.   
+![](http://i.imgur.com/CZC4eYh.png)  
 
 
 ## Saving Configuration
