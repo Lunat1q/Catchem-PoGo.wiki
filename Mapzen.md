@@ -25,14 +25,14 @@ Mapzen is an API used in the bot for gathering the required Altitude data.
 
 
 * **Step 3** 
-![](http://i.imgur.com/JzRPh4o.png)    
+![](http://i.imgur.com/UiAmNIF.png)    
   
   
 
 * **Step 4** 
-![](http://i.imgur.com/EufOcl7.png)  
+![](http://i.imgur.com/isAjkWi.png)  
   
 
 * **Steps 5 to 7** 
-![](http://i.imgur.com/4XPU9JG.png)
+![](http://i.imgur.com/Qkewjms.png)
 
