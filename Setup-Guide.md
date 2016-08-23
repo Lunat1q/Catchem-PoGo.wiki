@@ -1,5 +1,5 @@
 ## Downloading and Installing Bot :  
-* Download the latest release from here: https://github.com/Lunat1q/Catchem-PoGo/releases  
+* Download the [Latest Release](https://github.com/Lunat1q/Catchem-PoGo/releases/download/v1.4.4.1/Catchem_v1.4.4.1.7z).   
 ![](https://images-1.discordapp.net/.eJwtyEkOwyAMAMC_8AAW4yzkN4ggEjWxEXbUQ9W_99I5zsc84zKbOVS7bM7tpxQeuxXlkVu1jbldNfdTbOHbZdVcjruSioOwRA-Y5hUxLeAj_GtCv84YEkwhuodexG-ynZr5_gAFYiLM.idj9JIbkVNCTeeO4YIjneBMmoPA.png)  
 * Go to extraction folder:  
 ![](https://images-2.discordapp.net/.eJwtyEEOhCAMAMC_8ADqVkT0NwQJmtWW0BoPxr-7hz3O3OZsu5nNqlplBlg2SdwWK8otlmwLc9lzrJvYxAdE1ZjWI5MK4GfsO3STD85NI3Y9_msI_gc_IIYAJ32JL7KVinleBdIi0w.5RnsHZTVto2ZS7pHdkGWnTRXewo.png)  
@@ -127,11 +127,6 @@ This is where you can configure settings for Device Information.
 This is where you can configure the bots for Delay Settings. 
 ![](http://i.imgur.com/CZC4eYh.png)
 
-
-## Sniping Settings
-This is where you can configure Sniping with the bot (CURRENTLY DISABLED) 
-![](http://i.imgur.com/kzDRhrv.png)  
-**PLEASE DO NOT MESSAGE OR MAKE ISSUE ON GITHUB OVER SNIPING AS IT IS NOT IMPLEMENTED CURRENTLY!**
 
 ## Saving Configuration
 Finally, after you have configured your bot, don't forget to click the save button to save your config. 
