@@ -7,7 +7,7 @@ When using the Google Directions API you will see a few routes on the map, These
 
 # Setup Guide
 
-* Go to Google console: https://console.developers.google.com/projectselector/apis/enabled  
+* Go to the [Google API Console](https://console.developers.google.com/projectselector/apis/enabled ).   
 ![](https://images-1.discordapp.net/.eJwtyEEOhCAMAMC_8ACKhSj4G4IEjdoSWuNhs3_fy85xPuYZl1nNrtplBdgOKTw2K8ojt2obc7tq7ofYwjdk1Vz2u5IK4LR4hyHNMYS0oPP4rxgjTik6P4cED53EL9lOzXx_BtMi3g.2bUs92taEqkrkA9FSqAKBa2ss7M.png)  
 * Create project name, select App engine location, accept ToS:  
 ![](https://images-2.discordapp.net/.eJwtyEEOhCAMAMC_8ADoYiPibwgSNGpLaM0ejH83m-wc5zZXP8xsVtUms3PLJpn7YkW5p1psZa5HSW0Tm_l0STXl9Syk4vwnDOAxjhNiDB4G_6-IiDAGgF9dtBN_yTaq5nkBBNkiww.OYdg5vfFqEhNwh0CtL12AdU_t_U.png)  
