@@ -13,7 +13,7 @@
 ## Getting Started: Adding a New Bot  
 To get started, create a new bot by clicking the "ADD NEW BOT" Button in the menu in the top left-hand side of the application.
 ![](http://i.imgur.com/411RFVu.png)
-You will then see a pop-up that asks for a profile name, enter a name for this bot, then click yes to create the bot. (Note: This does not have to be your Pokemon account name!)  
+You will then see a pop-up that asks for a profile name, enter a name for this bot, then click yes to create the bot. (Note: This does not have to be your PoGo account name!)  
 
 Once you have done this, you should see the bot instance on the left-hand side of the program, click on this to access this bots settings page.
 ![](http://i.imgur.com/UeWmjMO.png)
@@ -24,51 +24,51 @@ Once you have done this, you should see the bot instance on the left-hand side o
 ## Account Setup
 The account Settings for the bot is where you enter your login credentials for the bot
 ![](http://i.imgur.com/hIhF9Ja.png)
-* **Auth Type:** This is where you select your Pokemon Go account type, Google or PTC.  
+* **Auth Type:** This is where you select your PoGo account type, Google or PTC.  
 * **Login:** This is where you enter your PTC username or Google account Email, depending on which type of account you have.  
 * **Password:** This is where you enter your PTC or Google Password for your Account.  
 
-## Pokemon Settings
+## Poke Settings
 This is where you can change most of the general settings for the bot.
 ![](http://i.imgur.com/STX4pBZ.png)
-* **Auto Level Pokemon:** When checked, the bot will automatically level up/upgrade your Pokemon if the other settings conditions are met.  
-* **Evolve all Pokemon above IV:** When checked, this will evolve all Pokemon if the other settings conditions are met.
-* **Evolve IV value:** This is the Minimum IV value that the bot will evolve all Pokemon above this IV, if you have sufficient candies.  
-* **Evolve all Pokemon with enough Candy:** When checked the bot will evolve all Pokemon if there is sufficient candy.  
-* **Keep Min CP:**  This setting sets the minimum CP for Pokemon to keep, All Pokemon below this CP will be Transferred.
-* **Keep Min Duplicate:** This setting sets the minimum duplicate Pokemon to Keep, the bot will keep at least the set amount of the same Pokemon and transfer the rest.  
-* **Keep Min IV %:**   This setting sets the minimum IV percentage for the Pokemon to keep, all Pokemon below this will be transferred if the other conditions are met.
-* **Poke balls/Pokemon:**  This setting sets the maximum amount of poke balls to use when trying to catch a Pokemon, if the maximum is met it will stop trying to capture it.
-* **Keep Pokemon that can Evolve:** This setting will not transfer any Pokemon that can evolve.
+* **Auto Level Poke:** When checked, the bot will automatically level up/upgrade your Poke if the other settings conditions are met.  
+* **Evolve all Poke above IV:** When checked, this will evolve all Poke if the other settings conditions are met.
+* **Evolve IV value:** This is the Minimum IV value that the bot will evolve all Poke above this IV, if you have sufficient candies.  
+* **Evolve all Poke with enough Candy:** When checked the bot will evolve all Poke if there is sufficient candy.  
+* **Keep Min CP:**  This setting sets the minimum CP for Poke to keep, All Poke below this CP will be Transferred.
+* **Keep Min Duplicate:** This setting sets the minimum duplicate Poke to Keep, the bot will keep at least the set amount of the same Poke and transfer the rest.  
+* **Keep Min IV %:**   This setting sets the minimum IV percentage for the Poke to keep, all Poke below this will be transferred if the other conditions are met.
+* **Poke balls/Poke:**  This setting sets the maximum amount of poke balls to use when trying to catch a Poke, if the maximum is met it will stop trying to capture it.
+* **Keep Poke that can Evolve:** This setting will not transfer any Poke that can evolve.
 * **Prioritize IV over CP:** This setting will determine if the bot will prefer CP or IV when transferring.
-* **Rename only above IV:** This setting will only rename Pokemon that has an IV higher than that set, also it will only rename if "rename Pokemon" is checked.
-* **Rename Pokemon:** When checked, the bot will rename Pokemon according to the template.
-* **Rename Template:**  This is the renaming template for the "Rename Pokemon" the default will give the output "Pokemon name_IV" eg. "Squirtle_70". Where {1} is the Pokemon's Name and {0} is the IV Percentage.
-* **Upgrade Pokemon CP Min:** This setting will change the minimum CP required for the bot to upgrade the Pokemon.  
-* **Upgrade IV Min:**  This setting will change the minimum IV required for the bot to upgrade the Pokemon.
+* **Rename only above IV:** This setting will only rename Poke that has an IV higher than that set, also it will only rename if "rename Poke" is checked.
+* **Rename Poke:** When checked, the bot will rename Poke according to the template.
+* **Rename Template:**  This is the renaming template for the "Rename Poke" the default will give the output "Poke name_IV" eg. "Squirtle_70". Where {1} is the Poke's Name and {0} is the IV Percentage.
+* **Upgrade Poke CP Min:** This setting will change the minimum CP required for the bot to upgrade the Poke.  
+* **Upgrade IV Min:**  This setting will change the minimum IV required for the bot to upgrade the Poke.
 * **Use lucky eggs while evolving:** when checked setting will use Lucky Eggs when evolving.
-* **Lucky eggs Min Pokemon:** This setting sets the minimum Pokemon required to use a lucky egg when evolving.
+* **Lucky eggs Min Poke:** This setting sets the minimum Poke required to use a lucky egg when evolving.
 * **Use Egg Incubators:**  when checked this setting will allow the bot to use egg incubators.
 * **Always prefer long distance egg:**  This setting will priorities higher Distance eggs over lower distance eggs when enabled.
-* **Transfer Duplicate Pokemon:** This setting when checked will transfer duplicate Pokemon when the criteria are met.         
+* **Transfer Duplicate Poke:** This setting when checked will transfer duplicate Poke when the criteria are met.         
 
 ## Catch Settings
-This is where you can configure settings for catching Pokemon  
+This is where you can configure settings for catching Poke  
 ![](http://i.imgur.com/OvbACSP.png)  
-* **Master Ball Below Catch Probability:** If Pokemon catch probability is below this value, use a Master ball.  
-* **Great Ball Below Catch Probability:** If Pokemon catch probability is below this value, use a Great ball.  
-* **Ultra Ball Below Catch Probability:** If Pokemon catch probability is below this value, use an Ultra ball.  
-* **Humanize throws:** If you want to make catching Pokemon look like a human is throwing enable this.  
+* **Master Ball Below Catch Probability:** If Poke catch probability is below this value, use a Master ball.  
+* **Great Ball Below Catch Probability:** If Poke catch probability is below this value, use a Great ball.  
+* **Ultra Ball Below Catch Probability:** If Poke catch probability is below this value, use an Ultra ball.  
+* **Humanize throws:** If you want to make catching Poke look like a human is throwing enable this.  
 * **Throw Accuracy Min:** Minimum throw accuracy.  
 * **Throw Accuracy Max:** Maximum throw accuracy.  
 * **Throw Spin Frequency:** How often should we spin the poke ball before throwing.  
-* **Use Pokemon To Not Catch Filter:** If there are specific Pokemon that you don't want to catch, enable this and add Pokemon name to the list to ignore from catching.  
-* **Use Ultra Ball Above IV:** If Pokemon's IV is above this amount uses an Ultra ball.  
-* **Use Great Ball Above IV:** If Pokemon's IV is above this amount uses a Great ball.  
-* **Use Berry Min CP:** If Pokemon CP is higher than this value, use a berry before throwing a ball to catch it.  
-* **Use Berry Min IV:** If Pokemon IV is higher than this value, use a berry before throwing a ball to catch it.  
-* **Use Berry below Catch Probability :** If Pokemon catch probability is below this value, use a berry before throwing a ball to catch it.  
-* **Catch Wild Pokemon :** If you want to catch wild Pokemon enable this.  
+* **Use Poke To Not Catch Filter:** If there are specific Poke that you don't want to catch, enable this and add Poke name to the list to ignore from catching.  
+* **Use Ultra Ball Above IV:** If Poke's IV is above this amount uses an Ultra ball.  
+* **Use Great Ball Above IV:** If Poke's IV is above this amount uses a Great ball.  
+* **Use Berry Min CP:** If Poke CP is higher than this value, use a berry before throwing a ball to catch it.  
+* **Use Berry Min IV:** If Poke IV is higher than this value, use a berry before throwing a ball to catch it.  
+* **Use Berry below Catch Probability :** If Poke catch probability is below this value, use a berry before throwing a ball to catch it.  
+* **Catch Wild Poke :** If you want to catch wild Poke enable this.  
 
 ## Item Settings
 This is where you can configure settings for Items.   
