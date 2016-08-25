@@ -4,7 +4,7 @@ A : You probably downloaded the source code rather than the release. Go to [this
 
 
 #Ban
-***Q : I can spin pokestops but pokemons flee, what should I do?***  
+***Q : I can spin pokestops but pokes flee, what should I do?***  
 A : It's a new kind of ban introduced by niantic, at the moment we don't any solution if not waiting for 24+ hours and let it solve by itself.  
 
 ***Q : I keep getting the "No usable PokeStops found in your area. Is your maximum distance too small?" error but I'm sure there are some, why is this happening?***  
