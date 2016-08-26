@@ -28,8 +28,9 @@ Commands are in the format: "command [option1] [option2]"
 ## You can set your username on Telegram mobile App following this steps
 1. Open left menu.
 2. Tap in Settings.
-3. Type your username.
-4. Save.
+3. Tap in username
+4. Type your username.
+5. Save.
 
 ## Visual Setup Guide
 
