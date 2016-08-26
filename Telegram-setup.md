@@ -5,11 +5,10 @@
 ## Commands
 Commands are in the format: "command [option1] [option2]"
 * help - Shows a list of available commands
-* listbots - shows a list of your bots and their number to control them with
+* bots - shows a list of your bots and their number to control them with
 * start [bot number or all] - Starts the entered bot number or all that are stopped or paused.
 * stop [bot number or all] - Stops the entered bot number or all that are running.
-* pause [bot number or all] - Pauses the entered bot or all that are running.
-* top [cp or iv] [bot number or all] - Shows the top 10 Pokemon for that bot with the highest CP/IV based on selection.  
+* top [bot number] [cp or iv] - Shows the top 10 Pokemon for that bot with the highest CP/IV based on selection.  
 * status [bot number] - Shows the current status of bot (rates, xp, etc...)
 
 
