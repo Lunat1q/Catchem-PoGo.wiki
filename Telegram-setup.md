@@ -21,9 +21,15 @@ Commands are in the format: "command [option1] [option2]"
 4. Message BotFather a username to give the bot. Note: It must end with the word "bot"  
 5. Copy the HTTP API Key that BotFather gives you.   
 6. Place the API Key into the "Telegram API Key" box.  
-7. Add your telegram username on Owner box. (You can set/find you're username in telegram app settings)
+7. Add your telegram username on Owner box. (if you doesn't know your username check section below)
 8. Search for your bots username or click the link like shown below and press start on your bot to begin the conversation.
-9. Start Telegram in Catchem.  
+9. Start Telegram in Catchem. 
+
+## You can set your username on Telegram mobile App following this steps
+1. Open left menu.
+2. Tap in Settings.
+3. Type your username.
+4. Save.
 
 ## Visual Setup Guide
 
