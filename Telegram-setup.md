@@ -63,14 +63,15 @@ Commands are in the format: "command [option1] [option2]"
 
 ***
 
+![](http://i.imgur.com/FYQlj5q.png)
+
+***
+
 
 ![](http://i.imgur.com/WvZVjwf.png)
 
 ***
 
-![](http://i.imgur.com/FYQlj5q.png)
-
-***
 
 
 
