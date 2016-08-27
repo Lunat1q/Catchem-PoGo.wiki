@@ -1,1 +1,1 @@
-This Project is for Educational purposes only! All rights to trademarks used are going to Nintendo and Niantic.
+This Project is for Educational purposes only! All rights to trademarks used are going to Nintendo and Niantic..
