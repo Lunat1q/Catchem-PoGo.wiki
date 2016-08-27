@@ -25,7 +25,7 @@ Commands are in the format: "command [option1] [option2]"
 8. Search for your bots username or click the link like shown below and press start on your bot to begin the conversation.
 9. Start Telegram in Catchem. 
 
-## You can set your username on Telegram mobile App following this steps
+## Setting your Telegram Username on a Mobile Device
 1. Open left menu.
 2. Tap in Settings.
 3. Tap in username
