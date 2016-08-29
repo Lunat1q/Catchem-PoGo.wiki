@@ -1,5 +1,5 @@
 ## Downloading and Installing Bot :  
-* Download the [Latest Release](https://github.com/Lunat1q/Catchem-PoGo/releases/download/v1.4.7.0/Catchem_v1.4.7.0.7z).   
+* Download the [Latest Release](https://github.com/Lunat1q/Catchem-PoGo/releases/download/1.4.8.1/Catchem.v1.4.8.1.7z).   
 ![](https://images-1.discordapp.net/.eJwtyEkOwyAMAMC_8AAW4yzkN4ggEjWxEXbUQ9W_99I5zsc84zKbOVS7bM7tpxQeuxXlkVu1jbldNfdTbOHbZdVcjruSioOwRA-Y5hUxLeAj_GtCv84YEkwhuodexG-ynZr5_gAFYiLM.idj9JIbkVNCTeeO4YIjneBMmoPA.png)  
 * Go to extraction folder:  
 ![](https://images-2.discordapp.net/.eJwtyEEOhCAMAMC_8ADqVkT0NwQJmtWW0BoPxr-7hz3O3OZsu5nNqlplBlg2SdwWK8otlmwLc9lzrJvYxAdE1ZjWI5MK4GfsO3STD85NI3Y9_msI_gc_IIYAJ32JL7KVinleBdIi0w.5RnsHZTVto2ZS7pHdkGWnTRXewo.png)  
