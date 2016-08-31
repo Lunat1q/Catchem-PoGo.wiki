@@ -11,3 +11,8 @@ At the start bot select 20 pokestops to build a route from, he send request to b
 20 pokestops is being selected in case to reduce API key usage, which is limited up to 2500 requests per day.
 <br><b>Green line</b> on the map - pokestops to optimize, in the order
 <br><b>Red line</b> - route from Google Directions API
+
+### How to transfer your hard designed custom route
+You want to transfer to the new release of catchem but don't want to lose your custom route?
+This is for you: make a copy of your old catchem.json of the old release and in the folder of the new release just 
+copy the routeinfo to the new catchem.json of the new release.
