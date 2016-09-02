@@ -48,3 +48,4 @@ A :  There's 2 possibilities why you got that error. 1st option you probably set
 
 ***Q : I want to bot multiple accounts. Can I do that?***  
 A :  Yes, It is possible to bot multiple accounts at one time. Although it is **highly** recommended to use proxies. Private proxies are better as they guarantee anonymity. Check below for recommendations on proxies. [Non-Free]
+[Click Here](https://www.sslprivateproxy.com/billing/aff.php?aff=684) For a trusted recommendation. There is also a discount code of 20% off using POKE20 on checkout. 
