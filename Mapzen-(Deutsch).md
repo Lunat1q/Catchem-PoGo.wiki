@@ -2,14 +2,14 @@
 Mapzen Elevation ist eine API, die der Bot nutzt, um die notwendigen Höhendaten für den jeweiligen aktuellen Standort zu bekommen.  
 
 ## Installation    
-1) Geht auf die [Mapzen Entwickler](https://mapzen.com/developers) Seite.
-2) Meldet euch mit einem GitHub Account an, indem ihr das Feld "Continue with github" in der Mitte der Seite anklickt.
-3) Scrollt bis zu dem Eintrag "Elevation Service" und klickt auf "+ New Key", um einen API Schlüssel zu generieren.
-4) Kopiert euch den gerade generierten Schlüssel in Mapzen.
-5) Öffnet den Catchem Bot und geht in die Einstellungen für den Bot, der den API Schlüssel nutzen soll.
-6) Sucht das Eingabefeld “Mapzen Elevation”.
-7) Fügt den kopierten API Schlüssel in das Feld ein.
-8) Speichert und habt Spaß damit.
+1) Geht auf die [Mapzen Entwickler](https://mapzen.com/developers) Seite.    
+2) Meldet euch mit einem GitHub Account an, indem ihr das Feld "Continue with github" in der Mitte der Seite anklickt.    
+3) Scrollt bis zu dem Eintrag "Elevation Service" und klickt auf "+ New Key", um einen API Schlüssel zu generieren.    
+4) Kopiert euch den gerade generierten Schlüssel in Mapzen.    
+5) Öffnet den Catchem Bot und geht in die Einstellungen für den Bot, der den API Schlüssel nutzen soll.    
+6) Sucht das Eingabefeld “Mapzen Elevation”.    
+7) Fügt den kopierten API Schlüssel in das Feld ein.    
+8) Speichert und habt Spaß damit.    
 
 
 ***
@@ -51,14 +51,14 @@ Wenn ihr die Mapzen API nutzt, seht ihr verschiedenfarbige Strecken im Bot:
 * **Blau:** Zurückgelegte Strecke des Bots.
 
 ## Installation    
-1) Geht auf die [Mapzen Entwickler](https://mapzen.com/developers) Seite.
-2) Meldet euch mit einem GitHub Account an, indem ihr das Feld "Continue with github" in der Mitte der Seite anklickt.
-3) Scrollt bis zu dem Eintrag "Turn by Turn" und klickt auf "+ New Key", um einen API Schlüssel zu generieren.
-4) Kopiert euch den gerade generierten Schlüssel in Mapzen.
-5) Öffnet den Catchem Bot und geht in die Einstellungen für den Bot, der den API Schlüssel nutzen soll.
-6) Ändert im Auswahlmenü “Routing Service” die Einstellung auf “MapzenValhalla”. 
-7) Fügt den kopierten API Schlüssel in das Feld “Mapzen Valhalla Routing” ein.
-8) Speichert und habt Spaß damit.
+1) Geht auf die [Mapzen Entwickler](https://mapzen.com/developers) Seite.    
+2) Meldet euch mit einem GitHub Account an, indem ihr das Feld "Continue with github" in der Mitte der Seite anklickt.    
+3) Scrollt bis zu dem Eintrag "Turn by Turn" und klickt auf "+ New Key", um einen API Schlüssel zu generieren.    
+4) Kopiert euch den gerade generierten Schlüssel in Mapzen.    
+5) Öffnet den Catchem Bot und geht in die Einstellungen für den Bot, der den API Schlüssel nutzen soll.    
+6) Ändert im Auswahlmenü “Routing Service” die Einstellung auf “MapzenValhalla”.     
+7) Fügt den kopierten API Schlüssel in das Feld “Mapzen Valhalla Routing” ein.    
+8) Speichert und habt Spaß damit.    
 
 ***  
 
