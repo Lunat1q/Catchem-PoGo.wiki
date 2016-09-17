@@ -10,8 +10,9 @@
 * **Wiki (Deutsch)**
  * **[Startseite](https://github.com/Lunat1q/Catchem-PoGo/wiki/Startseite)**
  * **[Installationsanleitung](https://github.com/Lunat1q/Catchem-PoGo/wiki/Installationsanleitung)**
-   * [Mapzen](https://github.com/Lunat1q/Catchem-PoGo/wiki/Mapzen-(Deutsch))
+    * [Mapzen](https://github.com/Lunat1q/Catchem-PoGo/wiki/Mapzen-(Deutsch))
     * [Google Directions](https://github.com/Lunat1q/Catchem-PoGo/wiki/Google-Directions-API-(Deutsch))
     * [Telegraminstallation](https://github.com/Lunat1q/Catchem-PoGo/wiki/Telegraminstallation)
+    * [Individuelle Route erstellen](https://github.com/Lunat1q/Catchem-PoGo/wiki/Individuelle-Route-erstellen)
  * **[Features (In Arbeit)](https://github.com/Lunat1q/Catchem-PoGo/wiki/Features)**
  * **[FAQ (In Arbeit)](https://github.com/Lunat1q/Catchem-PoGo/wiki/FAQ)**
