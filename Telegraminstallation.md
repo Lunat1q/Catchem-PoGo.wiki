@@ -16,13 +16,13 @@ Befehle sind in folgender Form zu schreiben: "Befehl [Option1] [Option2]"
 
 ## Installationsanleitung
 1. Suche den Benutzer "BotFather" oder klicke [HIER](https://telegram.me/botfather). Danach drücke start.       
-2. Schreibe dem Benutzer BotFather den Befehl "/newbot".      
-3. Schreibe dem Benutzer BotFather den Wunschnamen für den Bot.      
-4. Schreibe dem Benutzer BotFather einen Benutzernamen für den Bot, der mit "bot" endet.      
+2. Schreibe dem Benutzer "BotFather" den Befehl "/newbot".      
+3. Schreibe dem Benutzer "BotFather" den Wunschnamen für den Bot.      
+4. Schreibe dem Benutzer "BotFather" einen Benutzernamen für den Bot, der mit "bot" endet.      
 5. Kopiere den HTTP API Schlüssel, den du nun erhälst.     
 6. Füge den API Schlüssel in das Feld "Telegram API Key" im Catchem Bot ein.      
 7. Füge deinen Telegram Benutzernamen in das Feld "Besitzer" im Bot ein.    
-8. Suche nach dem Benutzernamen deines Bots oder klicke den Link aus der Unterhaltung mit dem benutzer BotFather.    
+8. Suche nach dem Benutzernamen deines Bots oder klicke den Link aus der Unterhaltung mit dem Benutzer "BotFather".    
 9. Starte Telegram im Catchem Bot.     
 
 ## Anleitung zum Setzen eines Telegram Benutzernamens auf deinem Handy
