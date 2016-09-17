@@ -94,40 +94,46 @@ Hier könnt ihr Änderungen an den Item Einstellungen vornehmen.
 * **Recycle at usage Percentage:** Legt fest, bei welchem Grad der Inventarfüllung der Bot Items recycelt. Angabe in Prozent (Dezimalzahl).    
 * **Translation language code:** Hier könnt ihr die Sprache ändern. Tragt “de” für deutsch ein.    
 
-## Proxy Settings
-This is where you can configure your proxy settings for the bot to use.    
+## Proxy Einstellungen
+Hier könnt ihr Proxy Einstellungen vornehmen, die eurer Bot verwenden soll.    
 ![](http://i.imgur.com/McrhgOM.png)  
-* **UseProxy:** Enables or Disables the use of a proxy server.
-* **Login:** Username for the proxy, If not required leave blank.
-* **Password:** Password for the proxy, If not required leave blank.
-* **Host:Port :** This is where you enter the proxy server IP or Web address provided (eg. 209.165.25.4:8080 or myProxy.com:8080)
+* **UseProxy:** Aktiviert bzw. Deaktiviert die Verwendung eines Proxy-Servers.    
+* **Login:** Benutzername für den Proxy. Falls nicht gebraucht, leer lassen.    
+* **Password:** Passwort für den Proxy. Falls nicht gebraucht, leer lassen.    
+* **Host:Port:** Tragt hier eure Proxy Server IP ein.    
 
-## Navigation/Location Settings
-This is where you can configure settings for Location and Navigation. (Stay tuned for an updated guide)
+## Navigations-/Standorteinstellungen
+Hier könnt ihr die Einstellungen für Navigation und Standort einstellen.
+![](https://i.gyazo.com/2762152cc30492d6c308fc3b158e24b2.png)  
+* **Altitude Current:** Die momentane Höhe auf der sich der Bot befindet (über NN).        
+* **Altitude Min/Max:** Minimal und maximal erlaubte Höhe für den Bot (Wird ignoriert, wenn ihr Mapzen Elevation API nutzt).    
+* **Latitude/Longitude:** Längen- und Breitengrad für euren Standort (Die richtigen Werte für euren Standort findet ihr z.B. auf http://www.latlong.net).    
+* **Teleport:** Der Bot teleportiert sich von Pokestop zu Pokestop, anstatt zu laufen.    
+* **Discovery pathing:** Bot erkennt Pokestops in der Nähe. Am besten optimierte Wegfindung im Moment. Bot ignoriert Wert für maximale Entfernung.    
+* **Max Spawn Location Offset:** Der Offset verhindert, dass der Bot jedesmal an direkt derselben Position startet.    
+* **Max Travel Distance In Meters:** Maximal erlaubte Distanz, die der Bot von seinem Startpunkt ausgehend zurücklegt.    
+* **Walking speed Min/Max:** Min/Max Botgeschwindigkeit in km/h.    
+* **Use Human Pathing:** Bot läuft nicht auf gerader Linie zu seinem nächsten Ziel, sondern weicht immer wieder leicht davon ab, um menschlicher zu wirken.    
+* **Stop Bot to Avoid Ban:** Tritt bei Anmeldung ein unbekannter Fehler auf, stoppt der Bot.        
+* **Use Mapzen Api Elevation:** Ist diese Einstellung aktiviert, nutzt der Bot akkuratere Höhenwerte für die aktuelle Position (nur mit Mapzen API).    
+* **Routing Service:** Hier könnt ihr die zu verwendende Wegfindung des Bots auswählen. Den nötigen API Schlüssel müsst ihr weiter unten ebenfalls eintragen.    
+* **Use Custom Route:** Ist diese Einstellung aktiviert, verwendet der Bot eine von euch angelegte und im Auswahlfenster “Select Custom Route” angegebene Strecke. Diese wird solange abgelaufen, bis ihr dem Bot eine andere Strecke vorschlagt oder die Einstellung deaktiviert.   
 
-![](http://i.imgur.com/852mtxG.png)  
-* **Altitude Current:** The current Altitude of the bot.
-* **Altitude Min/Max:** Minumum and maximum altitude allowed by the bot.
-* **Latitude/Longitude:** Is a geographic coordinate system. (To find lat & long coordinates use sites like http://www.latlong.net)
-* **Teleport:** Teleports between Pokestops instead of walking.
-* **Discovery pathing:** Starts to discover location around, most optimized pathing at the momment, **WILL IGNORE MAX DISTANCE**
-* **Max Spawn Location Offset:** Offset used so the bot doesn't spawn at the exact same location every time. 
-* **Max Travel Distance In Meters:** Maximum distance the bot is allowed to travel. (eg. Max value set to 100 and next pokestop is 105m away the bot won't go)
-* **Walking speed Min/Max:** The minimum and maximum speed in km/h the bot is allowed.
-* **Use Human Pathing:** Fuzzy the path to the next target to simulate human walking.
-* **Use Mapzen Api Elevation:** Used to get a more accurate altitude for the bot 
 
+## API Schlüssel
+Hier könnt ihr eure API Schlüssel für Wegfindung und Höhendaten eintragen. Habt ihr die Einstellung “Use Mapzen API Elevation” aktiviert, müsst ihr nun im Feld “Mapzen Elevation” euren entsprechenden API Schlüssel eintragen. Ebenso müsst ihr je nach ausgewählter Wegfindung in “Routing Service” nun euren entsprechenden API Schlüssel in das korrekte Feld eintragen.   
+![](https://i.gyazo.com/9904724b4c8bd83156b66b5ccbfb4620.png)
 
-## Device Info Settings
-This is where you can configure settings for Device Information.   
+## Geräteinformationseinstellungen
+Hier könnt ihr Geräteeinstellungen vornehmen. Entweder ihr simuliert ein beliebiges Handy oder ihr nehmt die Informationen eures eigenen Gerätes.   
 ![](http://i.imgur.com/W2IWNq1.png)  
   
 
-## Delay Settings  
-This is where you can configure the bots for Delay Settings.   
+## "Delay" Einstellungen  
+Hier könnt ihr für sämtliche Aktionen, die der Bot durchführen soll Verzögerungen in ms angeben, um sein Handeln menschlicher wirken zu lassen.   
 ![](http://i.imgur.com/CZC4eYh.png)  
 
 
-## Saving Configuration
-Finally, after you have configured your bot, don't forget to click the save button to save your config. 
+## Einstellungen speichern
+Zu guter Letzt dürft ihr natürlich nicht vergessen sämtliche Änderungen an den Einstellungen auch zu speichern. 
 ![](http://i.imgur.com/P86jrMo.png)
