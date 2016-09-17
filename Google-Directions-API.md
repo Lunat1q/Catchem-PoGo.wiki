@@ -1,9 +1,10 @@
 ## What is the Google Directions API?
-The Google Directions API is implemented in Catchem as an Alternative routing service. The bot will use the API to pull data from Google on the routes in between pokestops. The bot will pull a route between 20 pokestops and follow that route before asking for another route from google, allowing you to use the API well under the 2500 Request Maximum per day.
+The Google Directions API is implemented in Catchem as one of three (3) Routing Service Providers. The bot will use the API to pull data from Google on the routes in between pokestops. The bot will pull a route between 20 pokestops and follow that route before asking for another route from google, allowing you to use the API well under the 2500 Request Maximum per day.
 
 When using the Google Directions API you will see a few routes on the map, These are:
-* **Green** - Optimal Pokestop Path (in order). 
-* **Red** - route from Google Directions API.
+* **Green** - Optimal Pokestop Path, provided by Discovery Pathing setting. 
+* **Red** - Path acquired from Routing Service Provider, will hit all pokestops found through Discovery Pathing.
+* **Blue** - The Bots most recently traveled path.
 
 # Setup Guide
 
@@ -30,3 +31,6 @@ When using the Google Directions API you will see a few routes on the map, These
 * You’re done – your Key has been created and is ready to be used:  
 ![](https://images-2.discordapp.net/.eJwlyFEOgyAMANC7cACqpRHxNgQJmmlLaM0-lt19H3uf7-OecbnNHWZdN4D91CJj92oycqu-ibSr5n6qL3JDNsvluCubAs4xTEhpWYlSxCngvwLhjDGmBZFWePjF8mbfubnvDwXDItM.MgrtgPb6NkXJICZyTu1EFY1I-7c.png)  
 
+# Inputting Key
+* Select Google Directions from Routing Service drop-down list and input Generated Key in Google Directions Key box:
+![](http://i.imgur.com/0IIijz0.png)
