@@ -1,38 +1,38 @@
 
-## What is Telegram and what does it add to Catchem?
-[Telegram](https://telegram.org) is a free messaging app avaliable on Android, iOS, and Computer Platforms. The addition of telegram to Catchem allows you to remotely control your bots when you are not at your computer through the use of simple commands. 
+## Was ist Telegram und inwiefern erweitert es den Catchem Bot?
+[Telegram](https://telegram.org) ist eine kostenlose Nachrichtenanwendung, ähnlich WhatsApp, die auf Android, iOS oder Computerplattformen verwendet werden kann. Der Einbau einer Telegramfunktion in Catchem ermöglicht es den Bot mittels simpler Befehle vom Handy aus zu steuern.
 
-## Commands
-Commands are in the format: "command [option1] [option2]"
-* help - Shows a list of available commands
-* bots - shows a list of your bots and their number to control them with
-* start [bot number or all] - Starts the entered bot number or all that are stopped or paused.
-* stop [bot number or all] - Stops the entered bot number or all that are running.
-* top [bot number] [cp or iv] - Shows the top 10 Pokemon for that bot with the highest CP/IV based on selection.  
-* status [bot number] - Shows the current status of bot (rates, xp, etc...)
-
-
+## Befehle
+Befehle sind in folgender Form zu schreiben: "Befehl [Option1] [Option2]"
+* help - Zeigt eine Liste aller möglichen Befehle.
+* bots - Zeigt eine Liste aller Bots und ihrer Nummerierung, um sie zu kontrollieren.
+* start ['Botnummer' oder 'all'] - Startet den Bot mit der eingegebenen Nummer oder alle auf einmal.
+* stop ['Botnummer' oder 'all'] - Stoppt den Bot mit der eingegebenen Nummer oder alle auf einmal.
+* top ['Botnummer'] ['cp' oder 'iv'] - Zeigt die 10 Pokemon mit dem höchsten WP/IV Wert, je nach Wahl.  
+* status ['Botnummer'] - Zeigt den aktuellen Status des Bots (Sternenstaub, XP, usw...)
 
 
-## Written Setup Guide
-1. Search for the User "BotFather" or click [HERE](https://telegram.me/botfather) and click Start.   
-2. Message BotFather "/newbot"  
-3. Message BotFather the name to give the bot  
-4. Message BotFather a username to give the bot. Note: It must end with the word "bot"  
-5. Copy the HTTP API Key that BotFather gives you.   
-6. Place the API Key into the "Telegram API Key" box.  
-7. Add your telegram username on Owner box. (if you doesn't know your username check section below)
-8. Search for your bots username or click the link like shown below and press start on your bot to begin the conversation.
-9. Start Telegram in Catchem. 
 
-## Setting your Telegram Username on a Mobile Device
-1. Open left menu.
-2. Tap in Settings.
-3. Tap in username
-4. Type your username.
-5. Save.
 
-## Visual Setup Guide
+## Installationsanleitung
+1. Suche den Benutzer "BotFather" oder klicke [HIER](https://telegram.me/botfather). Danach drücke start.       
+2. Schreibe dem Benutzer BotFather den Befehl "/newbot".      
+3. Schreibe dem Benutzer BotFather den Wunschnamen für den Bot.      
+4. Schreibe dem Benutzer BotFather einen Benutzernamen für den Bot, der mit "bot" endet.      
+5. Kopiere den HTTP API Schlüssel, den du nun erhälst.     
+6. Füge den API Schlüssel in das Feld "Telegram API Key" im Catchem Bot ein.      
+7. Füge deinen Telegram Benutzernamen in das Feld "Besitzer" im Bot ein.    
+8. Suche nach dem Benutzernamen deines Bots oder klicke den Link aus der Unterhaltung mit dem benutzer BotFather.    
+9. Starte Telegram im Catchem Bot.     
+
+## Anleitung zum Setzen eines Telegram Benutzernamens auf deinem Handy
+1. Öffne den Telegram Bot.    
+2. Gehe in die Einstellungen.    
+3. Suche die Einstellung 'Benutzername'.    
+4. Gebe deinen Benutzernamen ein.    
+5. Speichere.    
+
+## Grafische Installationsanleitung
 
 ![](http://i.imgur.com/p29cPP0.png)  
 
