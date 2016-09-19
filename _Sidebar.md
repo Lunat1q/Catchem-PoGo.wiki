@@ -2,9 +2,11 @@
  * **[Home](https://github.com/Lunat1q/Catchem-PoGo/wiki)**
  * **[Setup Guide](https://github.com/Lunat1q/Catchem-PoGo/wiki/Setup-Guide)**
     * [Installing Catchem](https://github.com/Lunat1q/Catchem-PoGo/wiki/Installing-Catchem-PoGo-Bot)
-    * [Mapzen](https://github.com/Lunat1q/Catchem-PoGo/wiki/Mapzen)
-    * [Google Directions](https://github.com/Lunat1q/Catchem-PoGo/wiki/Google-Directions-API)
+    * [Upgrading To Newest Release](https://github.com/Lunat1q/Catchem-PoGo/wiki/Upgrading-Catchem-PoGo-Bot-To-Newest-Release)
+    * [Mapzen](https://github.com/Lunat1q/Catchem-PoGo/wiki/Mapzen-Unified-API-Key)
+    * [Google Directions](https://github.com/Lunat1q/Catchem-PoGo/wiki/Google-Directions-API-Key)
     * [Telegram setup](https://github.com/Lunat1q/Catchem-PoGo/wiki/Telegram-setup)
+    * [LINQPad SQL Viewer](https://github.com/Lunat1q/Catchem-PoGo/wiki/LINQPad---SQL-Viewer)
  * **[Features](https://github.com/Lunat1q/Catchem-PoGo/wiki/Features)**
  * **[FAQ](https://github.com/Lunat1q/Catchem-PoGo/wiki/FAQ)**
 
