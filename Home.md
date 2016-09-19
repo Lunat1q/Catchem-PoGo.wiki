@@ -5,7 +5,7 @@
 ### Please view our setup guide and FAQ before asking for Help!
 ### Useful Links:  
 
-*   [Setup Guide](https://github.com/Lunat1q/Catchem-PoGo/wiki/Setup-Guide)  
+*   [Setup Guides](https://github.com/Lunat1q/Catchem-PoGo/wiki/Setup-Guides)  
 *   [FAQ](https://github.com/Lunat1q/Catchem-PoGo/wiki/FAQ)   
 
 ### For help join our discord server:  
