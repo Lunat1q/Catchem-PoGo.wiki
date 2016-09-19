@@ -12,7 +12,7 @@ Need detailed instructions on how to setup the most popular routing services?
 * [Google Directions API Key](https://github.com/Lunat1q/Catchem-PoGo/wiki/Google-Directions-API-Key)
 
 Need help with Telegram?
-[Telegram Setup]([Telegram setup](https://github.com/Lunat1q/Catchem-PoGo/wiki/Telegram-setup))
+* [Telegram Setup](https://github.com/Lunat1q/Catchem-PoGo/wiki/Telegram-setup)
 
 Want to view the Database that Catchem generates?
 * [LINQPad SQL Viewer](https://github.com/Lunat1q/Catchem-PoGo/wiki/LINQPad---SQL-Viewer)
