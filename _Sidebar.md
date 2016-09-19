@@ -1,6 +1,6 @@
 * **Wiki (English)**
  * **[Home](https://github.com/Lunat1q/Catchem-PoGo/wiki)**
- * **[Setup Guide](https://github.com/Lunat1q/Catchem-PoGo/wiki/Setup-Guide)**
+ * **[Setup Guides](https://github.com/Lunat1q/Catchem-PoGo/wiki/Setup-Guides)**
     * [Installing Catchem](https://github.com/Lunat1q/Catchem-PoGo/wiki/Installing-Catchem-PoGo-Bot)
     * [Upgrading To Newest Release](https://github.com/Lunat1q/Catchem-PoGo/wiki/Upgrading-Catchem-PoGo-Bot-To-Newest-Release)
     * [Mapzen](https://github.com/Lunat1q/Catchem-PoGo/wiki/Mapzen-Unified-API-Key)
