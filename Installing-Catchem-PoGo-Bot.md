@@ -15,7 +15,7 @@ We update Catchem almost daily! You can always see what the newest features are 
 Currently, our newest release is considered a Pre-Release as it doesn't utilize the newest Pokemon Go APK 0.37, which means no Poke-Buddy. Once it is Reverse Engineered, we will transfer to the newer APK.
 
 
-**The Newest Release is always available on the [Release Page](https://github.com/Lunat1q/Catchem-PoGo/releases)**
+**The Newest Release is always available on the [Release Page](https://github.com/Lunat1q/Catchem-PoGo/releases).**
 
 ##  Extraction:
 
