@@ -4,7 +4,7 @@
 * Öffnet die Datei mit einer entsprechenden Packsoftware (z.B. WinRAR):  
 ![](https://i.gyazo.com/858a95bf552c72c78bd50532484ac27c.png)  
 * Entpackt die Dateien aus dem Archiv:  
-![](https://images-2.discordapp.net/.eJwtyFEOgyAMANC7cADaFaLW2xAkaFRKaM0-lt19P3uf7-OecbnV7WZdV4Dt0Cxj82oyUi2-itSrpH6oz3JDMkt5v0szBXrNASnytMTIM2Ggf02BiRiRmRCedjZ5N99bdd8fBagizw._npLiOazOj-xBgHrireaK8IR8vc.png)  
+![](https://i.gyazo.com/cb1331abe20eac69a1472fdeff96f106.png)  
 * Öffnet nun den entpackten Ordner:  
 ![](https://images-2.discordapp.net/.eJwtyMENwyAMAMBdGABTTCFkG0QQiZrYCDvqo-ru_fSe9zH3PM1qdtUhK8B2SOW5WVGepTfbmfvZyjjEVr6gqJa6X41UwD8SOh9yXELIyTv0_4rLMyeHiDFHuOlF_CY7qJvvDwa3It0.f7pIha8qFtKj891MW9NG2aAMvik.png)  
 * Erstmaliger Start des Bots (Öffnet die “Catchem.exe” als Administrator):  
