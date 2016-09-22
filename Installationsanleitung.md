@@ -8,7 +8,7 @@
 * Öffnet nun den entpackten Ordner:  
 ![](https://images-2.discordapp.net/.eJwtyMENwyAMAMBdGABTTCFkG0QQiZrYCDvqo-ru_fSe9zH3PM1qdtUhK8B2SOW5WVGepTfbmfvZyjjEVr6gqJa6X41UwD8SOh9yXELIyTv0_4rLMyeHiDFHuOlF_CY7qJvvDwa3It0.f7pIha8qFtKj891MW9NG2aAMvik.png)  
 * Erstmaliger Start des Bots (Öffnet die “Catchem.exe” als Administrator):  
-![](https://images-2.discordapp.net/.eJwtyFEOgyAMANC7cADqoLHibQgSNGpLaM0-lt19P3uf7-OecbnV7WZdV4Dt0CJj82oycqu-ibSr5n6oL3JDNstlvyubQnhRnAKmeUFMFKYY_kUYE0VMSAvCwyfLm33n5r4_Bvci4Q.eqhZRa2_vyYvmbEGovibO3mTeTM.png)  
+![](https://i.gyazo.com/7cf49f1d928f595fa6ee43fc42b5fabb.png)  
 
 ## Erste Schritte: Einen neuen Bot hinzufügen  
 Zu Beginn erstellt ihr einen neuen Bot, indem ihr auf das Feld “ ADD NEW BOT” in der oberen linken Ecke des Auswahlmenüs der Anwendung klickt.
