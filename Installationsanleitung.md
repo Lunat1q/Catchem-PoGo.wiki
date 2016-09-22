@@ -1,29 +1,45 @@
-## Anleitung zum Herunterladen und Installieren des Bots:  
+## Anleitung zum Herunterladen und Installieren des Bots:
+  
 * Ladet euch die [neueste Version](https://github.com/Lunat1q/Catchem-PoGo/releases) herunter.   
-![](https://i.gyazo.com/21565b64b7c30bf5ad3f61db3793e5b8.png)  
-* Öffnet die Datei mit einer entsprechenden Packsoftware (z.B. WinRAR):  
-![](https://i.gyazo.com/858a95bf552c72c78bd50532484ac27c.png)  
-* Entpackt die Dateien aus dem Archiv:  
-![](https://i.gyazo.com/cb1331abe20eac69a1472fdeff96f106.png)  
+![](https://i.gyazo.com/21565b64b7c30bf5ad3f61db3793e5b8.png)
+  
+* Öffnet die Datei mit einer entsprechenden Packsoftware (z.B. WinRAR):
+  
+![](https://i.gyazo.com/858a95bf552c72c78bd50532484ac27c.png) 
+ 
+* Entpackt die Dateien aus dem Archiv: 
+ 
+![](https://i.gyazo.com/cb1331abe20eac69a1472fdeff96f106.png)
+  
 * Öffnet nun den entpackten Ordner:  
-![](https://images-2.discordapp.net/.eJwtyMENwyAMAMBdGABTTCFkG0QQiZrYCDvqo-ru_fSe9zH3PM1qdtUhK8B2SOW5WVGepTfbmfvZyjjEVr6gqJa6X41UwD8SOh9yXELIyTv0_4rLMyeHiDFHuOlF_CY7qJvvDwa3It0.f7pIha8qFtKj891MW9NG2aAMvik.png)  
+
+![](https://i.gyazo.com/55b27023a8b63fa2ec1d421a1f18efeb.png) 
+ 
 * Erstmaliger Start des Bots (Öffnet die “Catchem.exe” als Administrator):  
+
 ![](https://i.gyazo.com/7cf49f1d928f595fa6ee43fc42b5fabb.png)  
 
 ## Erste Schritte: Einen neuen Bot hinzufügen  
+
 Zu Beginn erstellt ihr einen neuen Bot, indem ihr auf das Feld “ ADD NEW BOT” in der oberen linken Ecke des Auswahlmenüs der Anwendung klickt.
+
 ![](http://i.imgur.com/411RFVu.png)
+
 Ihr werdet dann ein Pop-up sehen, welches euch auffordert einen Profilnamen einzugeben. Gebt einen beliebigen Namen ein und bestätigt mit “Yes”. (Achtung: Der gewählte Name dient nur der eigenen Übersicht und muss nicht mit dem Namen des PoGo-Kontos übereinstimmen!)
 
 Nun sollte links im Auswahlmenü der erstellte Bot zu finden sein. Klickt diesen an, um die Einstellungen aufzurufen.
+
 ![](http://i.imgur.com/UeWmjMO.png)
 
 
 ***
 
 ## Kontoeinstellungen
+
 In den Kontoeinstellungen gebt ihr die Anmeldedaten für den Bot ein.
+
 ![](https://i.gyazo.com/8a9fb9fd099943d5f3a937ad3305a774.png)
+
 * **Auth Type:** Hier wählt ihr euren PoGo-Kontotyp aus, Google oder PTC.      
 * **Login:** Je nachdem welchen Kontotyp ihr benutzt, tragt ihr hier euren PTC Benutzernamen oder eure Google Mailadresse ein.       
 * **Password:** Hier tragt ihr das Google bzw. PTC Kontopasswort ein.    
@@ -31,8 +47,11 @@ In den Kontoeinstellungen gebt ihr die Anmeldedaten für den Bot ein.
 * **Desired Nick:** Gebt hier euren gewünschten Spielernamen ein.      
 
 ## Pokémoneinstellungen
+
 Hier könnt ihr die meisten allgemeinen Einstellungen des Bots ändern.
+
 ![](https://i.gyazo.com/762427bc37be90027e22b5c578dfd1eb.png)
+
 * **Evolve all Poke above IV:** Ist diese Einstellung aktiviert, entwickelt der Bot all eure Pokémon, sofern die jeweiligen Bedingungen erfüllt sind.    
 * **Evolve IV value:** Tragt hier den Mindestwert für IV ein, ab dem der Bot eure Pokémon entwickeln soll, sofern ihr genügend Bonbons habt.    
 * **Evolve all Poke with enough Candy:** Ist diese Einstellung aktiviert, entwickelt der Bot alle Pokémon mit ausreichend Bonbons.    
@@ -59,8 +78,11 @@ Hier könnt ihr die meisten allgemeinen Einstellungen des Bots ändern.
 * **Favorite Min IV:** Prozentualer Mindestwert für IV, um Pokémon favorisieren zu lassen.            
 
 ## “Fangen”-Einstellungen
-Hier könnt ihr die Einstellungen zum Fangen eines Pokémons ändern.  
+
+Hier könnt ihr die Einstellungen zum Fangen eines Pokémons ändern. 
+ 
 ![](https://i.gyazo.com/81a4ead947ea85367e09e414057c7c2d.png)  
+
 * **Master Ball Below Catch Probability:** Liegt die Fangwahrscheinlichkeit für das Pokémon unter dem angegeben Wert, so wird ein Meisterball verwendet.      
 * **Great Ball Below Catch Probability:** Liegt die Fangwahrscheinlichkeit für das Pokémon unter dem angegeben Wert, so wird ein Hyperball verwendet.      
 * **Ultra Ball Below Catch Probability:** Liegt die Fangwahrscheinlichkeit für das Pokémon unter dem angegeben Wert, so wird ein Superball verwendet.      
@@ -85,8 +107,11 @@ Hier könnt ihr die Einstellungen zum Fangen eines Pokémons ändern.
 * **Use Schedule:** ist diese Einstellung aktiviert, hält der Bot sich an den Zeitplan und Aufgaben, die ihr im “Schedule” einstellt.      
 
 ## Item Einstellungen
-Hier könnt ihr Änderungen an den Item Einstellungen vornehmen.   
+
+Hier könnt ihr Änderungen an den Item Einstellungen vornehmen.  
+ 
 ![](http://i.imgur.com/0aWYbll.png)  
+
 * **Amount of Poke balls to keep:** Hier legt ihr die Gesamtmenge an Pokebällen fest, die der Bot beim recyceln behalten soll.    
 * **Amount of Potions to keep:** Hier legt ihr die Gesamtmenge an Tränken fest, die der Bot beim recyceln behalten soll.    
 * **Amount of Revives to keep:** Hier legt ihr die Gesamtmenge an Belebern fest, die der Bot beim recyceln behalten soll.    
@@ -95,16 +120,22 @@ Hier könnt ihr Änderungen an den Item Einstellungen vornehmen.
 * **Translation language code:** Hier könnt ihr die Sprache ändern. Tragt “de” für deutsch ein.    
 
 ## Proxy Einstellungen
-Hier könnt ihr Proxy Einstellungen vornehmen, die eurer Bot verwenden soll.    
+
+Hier könnt ihr Proxy Einstellungen vornehmen, die eurer Bot verwenden soll.  
+  
 ![](http://i.imgur.com/McrhgOM.png)  
+
 * **UseProxy:** Aktiviert bzw. Deaktiviert die Verwendung eines Proxy-Servers.    
 * **Login:** Benutzername für den Proxy. Falls nicht gebraucht, leer lassen.    
 * **Password:** Passwort für den Proxy. Falls nicht gebraucht, leer lassen.    
 * **Host:Port:** Tragt hier eure Proxy Server IP ein.    
 
 ## Navigations-/Standorteinstellungen
+
 Hier könnt ihr die Einstellungen für Navigation und Standort einstellen.
-![](https://i.gyazo.com/2762152cc30492d6c308fc3b158e24b2.png)  
+
+![](https://i.gyazo.com/2762152cc30492d6c308fc3b158e24b2.png) 
+ 
 * **Altitude Current:** Die momentane Höhe auf der sich der Bot befindet (über NN).        
 * **Altitude Min/Max:** Minimal und maximal erlaubte Höhe für den Bot (Wird ignoriert, wenn ihr Mapzen Elevation API nutzt).    
 * **Latitude/Longitude:** Längen- und Breitengrad für euren Standort (Die richtigen Werte für euren Standort findet ihr z.B. auf http://www.latlong.net).    
@@ -121,19 +152,26 @@ Hier könnt ihr die Einstellungen für Navigation und Standort einstellen.
 
 
 ## API Schlüssel
-Hier könnt ihr eure API Schlüssel für Wegfindung und Höhendaten eintragen. Habt ihr die Einstellung “Use Mapzen API Elevation” aktiviert, müsst ihr nun im Feld “Mapzen Elevation” euren entsprechenden API Schlüssel eintragen. Ebenso müsst ihr je nach ausgewählter Wegfindung in “Routing Service” nun euren entsprechenden API Schlüssel in das korrekte Feld eintragen.   
+
+Hier könnt ihr eure API Schlüssel für Wegfindung und Höhendaten eintragen. Habt ihr die Einstellung “Use Mapzen API Elevation” aktiviert, müsst ihr nun im Feld “Mapzen Elevation” euren entsprechenden API Schlüssel eintragen. Ebenso müsst ihr je nach ausgewählter Wegfindung in “Routing Service” nun euren entsprechenden API Schlüssel in das korrekte Feld eintragen.  
+ 
 ![](https://i.gyazo.com/9904724b4c8bd83156b66b5ccbfb4620.png)
 
 ## Geräteinformationseinstellungen
-Hier könnt ihr Geräteeinstellungen vornehmen. Entweder ihr simuliert ein beliebiges Handy oder ihr nehmt die Informationen eures eigenen Gerätes.   
+
+Hier könnt ihr Geräteeinstellungen vornehmen. Entweder ihr simuliert ein beliebiges Handy oder ihr nehmt die Informationen eures eigenen Gerätes. 
+  
 ![](http://i.imgur.com/W2IWNq1.png)  
   
 
 ## "Delay" Einstellungen  
-Hier könnt ihr für sämtliche Aktionen, die der Bot durchführen soll Verzögerungen in ms angeben, um sein Handeln menschlicher wirken zu lassen.   
+
+Hier könnt ihr für sämtliche Aktionen, die der Bot durchführen soll Verzögerungen in ms angeben, um sein Handeln menschlicher wirken zu lassen.  
+ 
 ![](http://i.imgur.com/CZC4eYh.png)  
 
 
 ## Einstellungen speichern
+
 Zu guter Letzt dürft ihr natürlich nicht vergessen sämtliche Änderungen an den Einstellungen auch zu speichern. 
 ![](http://i.imgur.com/P86jrMo.png)
