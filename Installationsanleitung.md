@@ -2,7 +2,7 @@
 * Ladet euch die [neueste Version](https://github.com/Lunat1q/Catchem-PoGo/releases) herunter.   
 ![](https://i.gyazo.com/21565b64b7c30bf5ad3f61db3793e5b8.png)  
 * Öffnet die Datei mit einer entsprechenden Packsoftware (z.B. WinRAR):  
-![](https://images-2.discordapp.net/.eJwtyEEOhCAMAMC_8ADqVkT0NwQJmtWW0BoPxr-7hz3O3OZsu5nNqlplBlg2SdwWK8otlmwLc9lzrJvYxAdE1ZjWI5MK4GfsO3STD85NI3Y9_msI_gc_IIYAJ32JL7KVinleBdIi0w.5RnsHZTVto2ZS7pHdkGWnTRXewo.png)  
+![](https://i.gyazo.com/858a95bf552c72c78bd50532484ac27c.png)  
 * Entpackt die Dateien aus dem Archiv:  
 ![](https://images-2.discordapp.net/.eJwtyFEOgyAMANC7cADaFaLW2xAkaFRKaM0-lt19P3uf7-OecbnV7WZdV4Dt0Cxj82oyUi2-itSrpH6oz3JDMkt5v0szBXrNASnytMTIM2Ggf02BiRiRmRCedjZ5N99bdd8fBagizw._npLiOazOj-xBgHrireaK8IR8vc.png)  
 * Öffnet nun den entpackten Ordner:  
