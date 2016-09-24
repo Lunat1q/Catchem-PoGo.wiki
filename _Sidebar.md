@@ -1,5 +1,6 @@
 * **Wiki (English)**
  * **[Home](https://github.com/Lunat1q/Catchem-PoGo/wiki)**
+ * **[Features](https://github.com/Lunat1q/Catchem-PoGo/wiki/Features)**
  * **[Setup Guides](https://github.com/Lunat1q/Catchem-PoGo/wiki/Setup-Guides)**
     * [Installing Catchem](https://github.com/Lunat1q/Catchem-PoGo/wiki/Installing-Catchem-PoGo-Bot)
     * [Upgrading To Newest Release](https://github.com/Lunat1q/Catchem-PoGo/wiki/Upgrading-Catchem-PoGo-Bot-To-Newest-Release)
@@ -7,7 +8,15 @@
     * [Google Directions](https://github.com/Lunat1q/Catchem-PoGo/wiki/Google-Directions-API-Key)
     * [Telegram setup](https://github.com/Lunat1q/Catchem-PoGo/wiki/Telegram-setup)
     * [LINQPad SQL Viewer](https://github.com/Lunat1q/Catchem-PoGo/wiki/LINQPad---SQL-Viewer)
- * **[Features](https://github.com/Lunat1q/Catchem-PoGo/wiki/Features)**
+ * **[How-To Guides](https://github.com/Lunat1q/Catchem-PoGo/wiki/How-To-Guides)**
+	* [Menu Pane](https://github.com/Lunat1q/Catchem-PoGo/wiki/Menu-Pane-Overview)
+	* [Settings](https://github.com/Lunat1q/Catchem-PoGo/wiki/Settings-Overview)
+	* [Poke List](https://github.com/Lunat1q/Catchem-PoGo/wiki/Poke-List-Settings-Overview)
+	* [Maps & Console](https://github.com/Lunat1q/Catchem-PoGo/wiki/Maps-&-Console-Overview)
+	* [Player Tab](https://github.com/Lunat1q/Catchem-PoGo/wiki/Player-Tab-Overview)
+	* [Poke Tab](https://github.com/Lunat1q/Catchem-PoGo/wiki/Poke-Tab-Overview)
+	* [Pokedex Tab](https://github.com/Lunat1q/Catchem-PoGo/wiki/Pokedex-Overview)
+	* [Route Creator](https://github.com/Lunat1q/Catchem-PoGo/wiki/Route-Creator-Overview)
  * **[FAQ](https://github.com/Lunat1q/Catchem-PoGo/wiki/FAQ)**
 
 * **Wiki (Deutsch)**
