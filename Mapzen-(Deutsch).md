@@ -17,7 +17,7 @@ Wenn ihr die Mapzen API nutzt, seht ihr verschiedenfarbige Strecken im Bot:
 3) Klickt auf "+ New Key", um einen API Schlüssel zu generieren.    
 4) Kopiert euch den gerade generierten Schlüssel in Mapzen.    
 5) Öffnet den Catchem Bot und geht in die Einstellungen für den Bot, der den API Schlüssel nutzen soll.    
-6) Setzt einen Haken bei “Benutzt Mapzen Elevation API”.    
+6) Setzt einen Haken bei “Benutzt Mapzen Elevation API” und "Benutzt aufdeckende Wegfindung".    
 7) Ändert den Wegfindungsdienst in "MapzenValhalla".    
 8) Fügt den kopierten API Schlüssel in das Feld ein.    
 9) Speichert die Einstellungen.         
