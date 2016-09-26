@@ -7,8 +7,7 @@
     * [Mapzen](https://github.com/Lunat1q/Catchem-PoGo/wiki/Mapzen-Unified-API-Key)
     * [Google Directions](https://github.com/Lunat1q/Catchem-PoGo/wiki/Google-Directions-API-Key)
     * [Telegram setup](https://github.com/Lunat1q/Catchem-PoGo/wiki/Telegram-setup)
-    * [LINQPad SQL Viewer](https://github.com/Lunat1q/Catchem-PoGo/wiki/LINQPad---SQL-Viewer)
- * **[How-To Guides](https://github.com/Lunat1q/Catchem-PoGo/wiki/How-To-Guides)**
+   * **[How-To Guides](https://github.com/Lunat1q/Catchem-PoGo/wiki/How-To-Guides)**
 	* [Menu Pane](https://github.com/Lunat1q/Catchem-PoGo/wiki/Menu-Pane-Overview)
 	* [Settings](https://github.com/Lunat1q/Catchem-PoGo/wiki/Settings-Overview)
 	* [Poke List](https://github.com/Lunat1q/Catchem-PoGo/wiki/Poke-List-Settings-Overview)
