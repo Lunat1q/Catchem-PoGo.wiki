@@ -159,7 +159,7 @@ Hier könnt ihr eure API Schlüssel für Wegfindung und Höhendaten eintragen. H
 
 ## Geräteinformationseinstellungen
 
-Hier könnt ihr Geräteeinstellungen vornehmen. Entweder ihr simuliert ein beliebiges Handy oder ihr nehmt die Informationen eures eigenen Gerätes. 
+Hier könnt ihr Geräteeinstellungen vornehmen. Wichtig dabei ist, dass ihr ein **iOS Gerät** simuliert! 
   
 ![Imgur](http://i.imgur.com/QEeI9uZ.jpg)  
   
