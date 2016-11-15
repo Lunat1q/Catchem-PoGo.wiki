@@ -16,8 +16,8 @@ Wenn ihr Google Directions API nutzt, seht ihr verschiedenfarbige Strecken im Bo
 
 ![Imgur](http://i.imgur.com/XWq0E3A.jpg)
 
-![Imgur](http://i.imgur.com/6hdUO6S.jpg) 
-\*Anmerkung: Das Erstellen des Projektes nimmt etwas Zeit in Anspruch:  
+* Anmerkung: Das Erstellen des Projektes nimmt etwas Zeit in Anspruch.
+![Imgur](http://i.imgur.com/6hdUO6S.jpg)  
 
 * Aktiviert die API Fumktion:  
 ![](https://i.gyazo.com/3504c11e7342bd32f8a9eb57ba6dcf69.png)  
