@@ -74,8 +74,9 @@ Hier könnt ihr die meisten allgemeinen Einstellungen des Bots ändern.
 * **Use Egg Incubators:** Ist diese Einstellung aktiviert, nutzt der Bot Ei-Brutmaschinen.    
 * **Always prefer long distance egg:** Ist diese Einstellung aktiviert, bevorzugt der Bot immer die Eier mit der größeren Distanz.    
 * **Use only unlimited incubator:** Ist diese Einstellung aktiviert, nutzt der Bot lediglich die Brutmaschine mit unendlichen Anwendungen zum Ausbrüten.    
-* **Auto favorite Poke:** Ist diese Einstellung aktiviert, favorisiert der Bot automaisch Pokémon, wenn bestimmte Bedingungen erfüllt sind.    
+* **Auto favorite Poke:** Ist diese Einstellung aktiviert, favorisiert der Bot automatisch Pokémon, wenn bestimmte Bedingungen erfüllt sind.    
 * **Favorite Min IV:** Prozentualer Mindestwert für IV, um Pokémon favorisieren zu lassen.            
+* **Auto unfavorite Poke:** Ist diese Einstellung aktiviert, werden favorisierte Pokémon von der Favoritenliste entfernt, wenn bestimmte Bedingungen erfüllt sind. 
 
 ## “Fangen”-Einstellungen
 
