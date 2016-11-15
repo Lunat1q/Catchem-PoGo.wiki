@@ -1,6 +1,6 @@
 #Operation
 ***Q : Ich habe den Bot heruntergeladen, aber ich finde einfach keinen Weg den Bot zu starten.***  
-A : Du hast wahrscheinlich den "Source Code" heruntergeladen und nicht das neuste "Release". Öffne [diese](https://github.com/Lunat1q/Catchem-PoGo/releases) Seite und lade die neuste Version von Catchem herunter (=Catchem_x.x.x.x_buildx.7z). Des Weiteren könnt ihr für mehr Details unsere [Installationsanleitung](https://github.com/Lunat1q/Catchem-PoGo/wiki/Installationsanleitung) besuchen.
+A : Du hast wahrscheinlich den "Source Code" heruntergeladen und nicht das neuste "Release". Lade dir [hier](https://github.com/Lunat1q/Catchem-PoGo/releases) die neuste Version von Catchem herunter (=Catchem_x.x.x.x_buildx.7z). Des Weiteren könnt ihr für mehr Details unsere [Installationsanleitung](https://github.com/Lunat1q/Catchem-PoGo/wiki/Installationsanleitung) besuchen.
 
 
 
