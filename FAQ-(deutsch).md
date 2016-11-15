@@ -12,7 +12,7 @@ A : Kontrolliere in deinen Einstellungen ob "loot pokestops" aktiv ist.
 
 ***Q : Alle Pokemon fliehen und/oder ich erhalte keine Items von Pokestops?***  
 A : Du hast wahrscheinlich einen Softbann erhalten. Beachte, dass du in 23 Stunden nicht mehr als 1000 Pokemon fangen und nicht mehr als 2000 Pokestops benutzen darfst
-Außerdem gibt es einen IP-Bann bei dem dir weder Pokemon noch Pokestops angezeigt werden. Um den Bann aufzulösen, musst du deinen Router neu starten, sofern du eine dynamische IP-Adresse besitzt. Falls ihr keine dynamische IP besitzt könnt ihr einen Proxy oder VPN client dazu benutzen den Bann zu umgehen. Natürlich könnt ihr auch einfach warten bis eure IP wieder funktioniert.
+Außerdem gibt es einen IP-Bann bei dem dir weder Pokemon noch Pokestops angezeigt werden. Um den Bann aufzulösen, musst du deinen Router neu starten, sofern du eine dynamische IP-Adresse besitzt. Falls ihr keine dynamische IP besitzt könnt ihr einen Proxy oder VPN client dazu benutzen den Bann zu umgehen. Natürlich könnt ihr auch einfach warten bis eure IP wieder funktioniert (15min bis zu 24h).
 
 
 
@@ -31,19 +31,19 @@ A :  Proxys sind hilfreich beim Umgehen eines IP-Banns, um mehrere Accounts glei
 
 
 
-***Q : “Niantic Servers unstable, throttling API Calls.” Error.***  
-A :  You may see this error every now and then in the console for Catchem, if this error only appears ~1 per hour you should likely be fine. It is nothing to worry about at all. If you do happen to receive this error a lot more than once per hour then you may need to increase your delay settings or if you are running multiple bots from one IP you will also receive this error. More info on how to increase delays can be found below.
+***Q : “Niantic Servers unstable, throttling API Calls.” Fehler.***  
+A :  Sofern dieser Fehler nur ungefähr ein Mal pro Stunde auftaucht, müsst ihr euch keine Sorgen machen. Falls ihr diese Meldung jedoch öfter seht, habt ihr wahrscheinlich zu geringe Verzögerungen (="delays") eingestellt oder ihr botet gleichzeitig mehrere Accounts über die selbe IP-Adresse. Falls ihr eure Einstellungen dann nicht ändert, kann das zu einem IP-Bann führen. Es wird empfohlen nur einen Account pro IP-Adresse zu verwenden.
 
 
 
-***Q :  Can I snipe with Catchem?***  
-A :  You can’t,sniping is disabled in Catchem as it is a very risky feature to use. With a recent feature added to Pokemon go each Pokemon has a unique identifier [As shown Below.] That Niantic can use to see if you have been catching Pokemon from different areas of the world.
+***Q :  Kann ich mit Catchem Pokemon "snipen"?***  
+A :  "Snipen" funktioniert mit Catchem nicht, da es sehr riskant ist und sehr wahrscheinlich einen Bann zur Folge hat. Jedes Pokemon besitzt eine einzigartige Identifikationsnummer (wie unten zu sehen), sodass "Niantic" sehr einfach erkennen kann, wo ihr eure Pokemon gefangen habt.
 ![](https://i.gyazo.com/2593b51902396ec398ef0e142854c740.png)
 
 
 
-***Q : How can I choose a team in Catchem?***  
-A :  In the ‘Inventory’ Tab, there will be a Pokeball icon in the top right corner, clicking on that after level 5 will grant you the option to choose your preferred team.
+***Q : Wie kann ich ein Team mit Hilfe von Catchem auswählen?***  
+A :  Unter der Kategorie "Player" könnt ihr in der Ecke rechts oben ein "PokeBall" Symbol sehen. Wenn Stufe 5 erreicht habt und ihr dann das Symbol anklickt, könnt ihr euer gewünschtes Team auswählen.
 
 
 
