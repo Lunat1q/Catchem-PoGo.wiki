@@ -50,7 +50,7 @@ In den Kontoeinstellungen gebt ihr die Anmeldedaten für den Bot ein.
 
 Hier könnt ihr die meisten allgemeinen Einstellungen des Bots ändern.
 
-![](https://i.gyazo.com/762427bc37be90027e22b5c578dfd1eb.png)
+![Imgur](http://i.imgur.com/oy6h9AF.jpg)
 
 * **Evolve all Poke above IV:** Ist diese Einstellung aktiviert, entwickelt der Bot all eure Pokémon, sofern die jeweiligen Bedingungen erfüllt sind.    
 * **Evolve IV value:** Tragt hier den Mindestwert für IV ein, ab dem der Bot eure Pokémon entwickeln soll, sofern ihr genügend Bonbons habt.    
@@ -81,7 +81,7 @@ Hier könnt ihr die meisten allgemeinen Einstellungen des Bots ändern.
 
 Hier könnt ihr die Einstellungen zum Fangen eines Pokémons ändern. 
  
-![](https://i.gyazo.com/81a4ead947ea85367e09e414057c7c2d.png)  
+![Imgur](http://i.imgur.com/19cIofe.jpg)
 
 * **Master Ball Below Catch Probability:** Liegt die Fangwahrscheinlichkeit für das Pokémon unter dem angegeben Wert, so wird ein Meisterball verwendet.      
 * **Great Ball Below Catch Probability:** Liegt die Fangwahrscheinlichkeit für das Pokémon unter dem angegeben Wert, so wird ein Hyperball verwendet.      
@@ -110,7 +110,7 @@ Hier könnt ihr die Einstellungen zum Fangen eines Pokémons ändern.
 
 Hier könnt ihr Änderungen an den Item Einstellungen vornehmen.  
  
-![](http://i.imgur.com/0aWYbll.png)  
+![Imgur](http://i.imgur.com/aOkSJQW.jpg)
 
 * **Amount of Poke balls to keep:** Hier legt ihr die Gesamtmenge an Pokebällen fest, die der Bot beim recyceln behalten soll.    
 * **Amount of Potions to keep:** Hier legt ihr die Gesamtmenge an Tränken fest, die der Bot beim recyceln behalten soll.    
@@ -123,7 +123,7 @@ Hier könnt ihr Änderungen an den Item Einstellungen vornehmen.
 
 Hier könnt ihr Proxy Einstellungen vornehmen, die eurer Bot verwenden soll.  
   
-![](http://i.imgur.com/McrhgOM.png)  
+![Imgur](http://i.imgur.com/S4hv3Yd.jpg)
 
 * **UseProxy:** Aktiviert bzw. Deaktiviert die Verwendung eines Proxy-Servers.    
 * **Login:** Benutzername für den Proxy. Falls nicht gebraucht, leer lassen.    
@@ -134,7 +134,7 @@ Hier könnt ihr Proxy Einstellungen vornehmen, die eurer Bot verwenden soll.
 
 Hier könnt ihr die Einstellungen für Navigation und Standort einstellen.
 
-![](https://i.gyazo.com/2762152cc30492d6c308fc3b158e24b2.png) 
+![Imgur](http://i.imgur.com/zT47vQ9.jpg) 
  
 * **Altitude Current:** Die momentane Höhe auf der sich der Bot befindet (über NN).        
 * **Altitude Min/Max:** Minimal und maximal erlaubte Höhe für den Bot (Wird ignoriert, wenn ihr Mapzen Elevation API nutzt).    
@@ -155,7 +155,7 @@ Hier könnt ihr die Einstellungen für Navigation und Standort einstellen.
 
 Hier könnt ihr eure API Schlüssel für Wegfindung und Höhendaten eintragen. Habt ihr die Einstellung “Use Mapzen API Elevation” aktiviert, müsst ihr nun im Feld “Mapzen Elevation” euren entsprechenden API Schlüssel eintragen. Ebenso müsst ihr je nach ausgewählter Wegfindung in “Routing Service” nun euren entsprechenden API Schlüssel in das korrekte Feld eintragen.  
  
-![](https://i.gyazo.com/9904724b4c8bd83156b66b5ccbfb4620.png)
+![Imgur](http://i.imgur.com/xcKM0Pl.jpg)
 
 ## Geräteinformationseinstellungen
 
