@@ -38,7 +38,7 @@ Nun sollte links im Auswahlmenü der erstellte Bot zu finden sein. Klickt diesen
 
 In den Kontoeinstellungen gebt ihr die Anmeldedaten für den Bot ein.
 
-![](http://imgur.com/NlhCelp)
+![](http://imgur.com/a/l5oON)
 
 * **Auth Type:** Hier wählt ihr euren PoGo-Kontotyp aus, Google oder PTC.      
 * **Login:** Je nachdem welchen Kontotyp ihr benutzt, tragt ihr hier euren PTC Benutzernamen oder eure Google Mailadresse ein.       
