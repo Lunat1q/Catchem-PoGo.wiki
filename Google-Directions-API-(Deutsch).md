@@ -21,8 +21,7 @@ Wenn ihr Google Directions API nutzt, seht ihr verschiedenfarbige Strecken im Bo
 ![](https://i.gyazo.com/0b3773f59de8f7794b4eb985c19f2b46.png)  
 * Klickt dann auf aktivieren:  
 ![](https://i.gyazo.com/e256e014c3691d3c4ae8a2dde8c34838.png)  
-* Wiederholt das Ganze mit der ”Google Maps Elevation API”.
-![](https://i.gyazo.com/d482ecdc748d8a541b3907cea1890dad.png)  
+* Wiederholt das Ganze mit der ”Google Maps Elevation API”. 
 * Jetzt klickt ihr bitte auf ”Zugangsdaten” und danach erstellt ihr die Anmeldedaten:  
 ![Imgur](http://i.imgur.com/ZxHgcqV.jpg)  
 * Wählt “API-Schlüssel” aus:  
