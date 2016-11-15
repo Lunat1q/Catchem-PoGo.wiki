@@ -17,12 +17,17 @@ Außerdem gibt es einen IP-Bann bei dem dir weder Pokemon noch Pokestops angezei
 
 
 ***Q : Wo finde ich den Mapzen API/Google API Schlüssel?***  
-A : Falls ihr bereits einen Schlüssel erstellt habt, könnt ihr den Mapzen API Schlüssel [**hier**](https://mapzen.com/developers/sign_in) und euren Google API Schlüssel [**hier**](https://developers.google.com/maps/documentation/directions/) finden. Habt ihr leider noch keinen Schlüssel erstellt euch bitte einen. Hier findet ihr eine detailierte Anleitung zur Erstellung des [**Google Schlüssels**](https://github.com/Lunat1q/Catchem-PoGo/wiki/Google-Directions-API-(Deutsch)) bzw. des [**Mapzen Schlüssels**](https://github.com/Lunat1q/Catchem-PoGo/wiki/Mapzen-(Deutsch)).
+A : Falls ihr bereits einen Schlüssel erstellt habt, könnt ihr den Mapzen API Schlüssel [**hier**](https://mapzen.com/developers/sign_in) und euren Google API Schlüssel [**dort**](https://developers.google.com/maps/documentation/directions/) finden. Hier findet ihr eine detailierte Anleitung zur Erstellung des [**Google Schlüssels**](https://github.com/Lunat1q/Catchem-PoGo/wiki/Google-Directions-API-(Deutsch)) bzw. des [**Mapzen Schlüssels**](https://github.com/Lunat1q/Catchem-PoGo/wiki/Mapzen-(Deutsch)), falls ihr noch keinen besitzt.
 
 
 
-***Q : How to setup and configure proxies for Catchem.***  
-A :  Proxies can help a lot with either bypassing an IP Softban or just multi-botting in general, it is recommended to get paid private proxies as they involve more security and anonymity. When you have the proxies you would prefer to use you can enter it in Host:Port and Enable proxies. 
+***Q : Wie benutze ich einen Proxy bzw. was ist bei der Benutzung eines Proxys zu beachten?***  
+A :  Proxys sind hilfreich beim Umgehen eines IP-Banns, um mehrere Accounts gleichzeitig zu boten oder um den Bot in anderen Ländern zu verwenden. Es wird dabei empfohlen nur gekaufte und private Proxys zu verwenden, da diese sicherer und auch anonymer sind. Proxys die frei zugänglich sind führen häufig zu einem schnellen Bann. Unterstütze Proxy-formate sind "https" oder "Socks5". 
+![Imgur](http://i.imgur.com/S4hv3Yd.jpg)
+* **UseProxy:** Aktiviert bzw. Deaktiviert die Verwendung eines Proxy-Servers.    
+* **Login:** Benutzername für den Proxy. Falls nicht gebraucht, leer lassen.    
+* **Password:** Passwort für den Proxy. Falls nicht gebraucht, leer lassen.    
+* **Host:Port:** Tragt hier eure Proxy Server IP ein.  
 
 
 
