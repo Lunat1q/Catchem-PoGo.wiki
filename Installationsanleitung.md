@@ -120,7 +120,7 @@ Hier könnt ihr Änderungen an den Item Einstellungen vornehmen.
 * **Recycle at usage Percentage:** Legt fest, bei welchem Grad der Inventarfüllung der Bot Items recycelt. Angabe in Prozent (Dezimalzahl).    
 * **Translation language code:** Hier könnt ihr die Sprache ändern. Tragt “de” für deutsch ein.    
 
-## Proxy Einstellungen
+## Proxy Einstellungen (Https & Socks5)
 
 Hier könnt ihr Proxy Einstellungen vornehmen, die eurer Bot verwenden soll.  
   
