@@ -27,3 +27,6 @@
     * [Individuelle Route erstellen](https://github.com/Lunat1q/Catchem-PoGo/wiki/Individuelle-Route-erstellen)
  * **[Features (In Arbeit)](https://github.com/Lunat1q/Catchem-PoGo/wiki/Features)**
  * **[FAQ (deutsch)](https://github.com/Lunat1q/Catchem-PoGo/wiki/FAQ-(deutsch))**
+
+* **Wiki (French)**
+ * **[Bienvenue](https://github.com/Lunat1q/Catchem-PoGo/wiki/Bienvenue%5Bfr%5D)**
