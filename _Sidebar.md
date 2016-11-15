@@ -30,3 +30,4 @@
 
 * **Wiki (French)**
  * **[Bienvenue](https://github.com/Lunat1q/Catchem-PoGo/wiki/Bienvenue%5Bfr%5D)**
+ * **[Caractéristiques](https://github.com/Lunat1q/Catchem-PoGo/wiki/Caracteristiques)**
