@@ -47,7 +47,7 @@ A :  Unter der Kategorie "Player" könnt ihr in der Ecke rechts oben ein "PokeBa
 
 
 
-***Q : Ich erhalte die Meldung “No usable PokeStops found in your area. Is your maximum distance too small? error”***  
+***Q : Ich erhalte die Meldung “No usable PokeStops found in your area. Is your maximum distance too small?“.***  
 A :  Es gibt zwei mögliche Ursachen, weshalb ihr die Meldung erhaltet.
 1. Ihr habt falsche Koordinaten eingetragen und es gibt tatsächlich keine Pokestops in dem Bereich. Falls dies der Fall ist stoppt den Bot und gebt die richtigen Koordinaten ein.
 2. Ihr habt wohl einen IP-Bann erhalten. Dieser kann von 30min bis zu 24 Stunden dauern. Um den IP-Bann schneller zu beenden könnt ihr einen Proxy oder VPN client verwenden.
