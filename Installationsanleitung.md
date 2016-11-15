@@ -161,7 +161,7 @@ Hier könnt ihr eure API Schlüssel für Wegfindung und Höhendaten eintragen. H
 
 Hier könnt ihr Geräteeinstellungen vornehmen. Entweder ihr simuliert ein beliebiges Handy oder ihr nehmt die Informationen eures eigenen Gerätes. 
   
-![](http://i.imgur.com/W2IWNq1.png)  
+![Imgur](http://i.imgur.com/QEeI9uZ.jpg)  
   
 
 ## "Delay" Einstellungen  
