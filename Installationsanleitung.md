@@ -135,7 +135,7 @@ Hier könnt ihr Proxy Einstellungen vornehmen, die eurer Bot verwenden soll.
 
 Hier könnt ihr die Einstellungen für Navigation und Standort einstellen.
 
-![Imgur](http://i.imgur.com/zT47vQ9.jpg) 
+![Imgur](http://i.imgur.com/ejF4uzW.jpg?1)
  
 * **Altitude Current:** Die momentane Höhe auf der sich der Bot befindet (über NN).        
 * **Altitude Min/Max:** Minimal und maximal erlaubte Höhe für den Bot (Wird ignoriert, wenn ihr Mapzen Elevation API nutzt).    
