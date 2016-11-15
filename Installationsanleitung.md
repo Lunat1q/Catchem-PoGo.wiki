@@ -168,7 +168,7 @@ Hier könnt ihr Geräteeinstellungen vornehmen. Entweder ihr simuliert ein belie
 
 Hier könnt ihr für sämtliche Aktionen, die der Bot durchführen soll Verzögerungen in ms angeben, um sein Handeln menschlicher wirken zu lassen.  
  
-![](http://i.imgur.com/CZC4eYh.png)  
+![Imgur](http://i.imgur.com/CWp9mEQ.jpg)  
 
 
 ## Einstellungen speichern
