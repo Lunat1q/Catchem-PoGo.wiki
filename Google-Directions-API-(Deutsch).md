@@ -21,12 +21,12 @@ Wenn ihr Google Directions API nutzt, seht ihr verschiedenfarbige Strecken im Bo
 ![](https://i.gyazo.com/0b3773f59de8f7794b4eb985c19f2b46.png)  
 * Klickt dann auf aktivieren:  
 ![](https://i.gyazo.com/e256e014c3691d3c4ae8a2dde8c34838.png)  
-* Nun müsst ihr eure Anmeldedaten erstellen:  
+* Wiederholt das Ganze mit der ”Google Maps Elevation API”.
 ![](https://i.gyazo.com/d482ecdc748d8a541b3907cea1890dad.png)  
-* Anleitung zur Erstellung der Anmeldedaten:  
-![](https://images-1.discordapp.net/.eJwlyFEOgyAMANC7cACKBUW8DUGCZtoSWrOPZXffx97n-5hnXGYzh2qXDWA_pfDYrSiP3KptzO2quZ9iC9-QVXM57koqgFP0DkNa1hBSROfxXx7n1cU4J79MDh56Eb_Jdmrm-wMF6yLS.QKgIGEm1IXlhL4RuaewWaLxx1b4.png)  
-* Wählt “Google Maps Directions API” und “Web Server” aus  
-![](https://images-1.discordapp.net/.eJwlyFEOgyAMANC7cAAqbafD2xAkaKaU0Jp9LLv7PvY-38fd43Sr2826rgDboVnG5tVkpFp8FalnSf1Qn-WCZJbyfpVmChgWmpDj_GSOC06E_yIKGJk4PDDOcLdXk3fzvVX3_QEFWCLO.Y5zUU6mC-dGaTGHPmI0JG4Kwur0.png)  
+* Jetzt klickt ihr bitte auf ”Zugangsdaten” und danach erstellt ihr die Anmeldedaten:  
+![Imgur](http://i.imgur.com/ZxHgcqV.jpg)  
+* Wählt “API-Schlüssel” aus:  
+![Imgur](http://i.imgur.com/Ty3HMtl.jpg) 
 * Erstellt den API Schlüssel:  
 ![](https://images-1.discordapp.net/.eJwlyMENwyAMAMBdGACDsUrINoggEjWxETjqI-ruffSe95h7nGY1u2qfK8B2zCJjs1Nl5FZtE2lnzf2YtsgFWTWX_aqsE9DH4JDSayFKEV3Af4UQXULvaSEf4eY3y4dt52a-PwVMIsw.UXpM1SFed2k8ptOSUjwIfg0oKjU.png)  
 * Den Schlüssel könnt ihr nun kopieren und in den Boteinstellungen eintragen:  
