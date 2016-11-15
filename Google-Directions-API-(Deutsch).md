@@ -8,12 +8,13 @@ Wenn ihr Google Directions API nutzt, seht ihr verschiedenfarbige Strecken im Bo
 
 # Installationsanleitung
 
-* Geht auf die [Google API Konsole](https://console.developers.google.com/projectselector/apis/enabled ):   
-![](https://images-1.discordapp.net/.eJwtyEEOhCAMAMC_8ACKhSj4G4IEjdoSWuNhs3_fy85xPuYZl1nNrtplBdgOKTw2K8ojt2obc7tq7ofYwjdk1Vz2u5IK4LR4hyHNMYS0oPP4rxgjTik6P4cED53EL9lOzXx_BtMi3g.2bUs92taEqkrkA9FSqAKBa2ss7M.png)  
+* Geht auf die [Google API Konsole](https://console.developers.google.com/projectselector/apis/enabled )und loggt euch mit eurem Google Account ein:   
+![Imgur](http://i.imgur.com/H7PM0Cb.jpg)
 * Startet ein neues Projekt und wählt einen beliebigen Namen sowie den App Engine-Speicherort aus:  
-![](https://i.gyazo.com/4d26b66fb0b3e4f3b6e1cc961e18ac6b.png)  
-\*Anmerkung: Engine Speicherort ist frei wählbar, optimal wäre aber natürlich Europa:  
-![](https://i.gyazo.com/1b591665a74a70c47b3ed07cd5fd18e8.png)  
+![Imgur](http://i.imgur.com/jCgKCES.jpg)
+![Imgur](http://i.imgur.com/XWq0E3A.jpg)
+\*Anmerkung: Das Erstellen des Projektes nimmt etwas Zeit in Anspruch:  
+!![Imgur](http://i.imgur.com/6hdUO6S.jpg) 
 * Aktiviert die API Fumktion:  
 ![](https://i.gyazo.com/3504c11e7342bd32f8a9eb57ba6dcf69.png)  
 * Wählt in der Bibliothek die Anwendung “Google Maps Directions API” aus:  
