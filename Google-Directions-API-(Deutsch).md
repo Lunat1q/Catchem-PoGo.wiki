@@ -8,7 +8,7 @@ Wenn ihr Google Directions API nutzt, seht ihr verschiedenfarbige Strecken im Bo
 
 # Installationsanleitung
 
-* Geht auf die [Google API Konsole](https://console.developers.google.com/projectselector/apis/enabled )und loggt euch mit eurem Google Account ein:   
+* Geht auf die [Google API Konsole](https://console.developers.google.com/projectselector/apis/enabled ) und loggt euch mit eurem Google Account ein:   
 ![Imgur](http://i.imgur.com/H7PM0Cb.jpg)
 * Startet ein neues Projekt und wählt einen beliebigen Namen sowie den App Engine-Speicherort aus:  
 ![Imgur](http://i.imgur.com/jCgKCES.jpg)
