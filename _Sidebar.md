@@ -26,4 +26,4 @@
     * [Telegraminstallation](https://github.com/Lunat1q/Catchem-PoGo/wiki/Telegraminstallation)
     * [Individuelle Route erstellen](https://github.com/Lunat1q/Catchem-PoGo/wiki/Individuelle-Route-erstellen)
  * **[Features (In Arbeit)](https://github.com/Lunat1q/Catchem-PoGo/wiki/Features)**
- * **[FAQ (In Arbeit)](https://github.com/Lunat1q/Catchem-PoGo/wiki/FAQ)**
+ * **[FAQ (deutsch)](https://github.com/Lunat1q/Catchem-PoGo/wiki/FAQ-(deutsch))**
