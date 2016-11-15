@@ -4,19 +4,20 @@ A : Du hast wahrscheinlich den "Source Code" heruntergeladen und nicht das neust
 
 
 
-***Q : Cathem Bot isn’t looting pokestops?***  
-A : If you have upgraded the bot from a previous version, check settings to ensure “loot pokestops” is checked.
+***Q : Cathem benutzt leider keine Pokestops?***  
+A : Kontrolliere in deinen Einstellungen ob "loot pokestops" aktiv ist.
 ![](https://i.gyazo.com/2b88e93f97412a8716d6a554ddba4c66.png)
 
 
 
-***Q : All pokemon Flee and not receiving items from pokestops?***  
-A : There is good likelihood you are ‘IP Softbanned’ Causes included jumping long distances as well as too many requests from the same IP. Fixes for this error include IF you have a dynamic IP you can simply restart your router and it will be solved. If you do not have a dynamic IP you will likely need to use a proxy or VPN.
+***Q : Alle Pokemon fliehen und/oder ich erhalte keine Items von Pokestops?***  
+A : Du hast wahrscheinlich einen Softbann erhalten. Beachte, dass du in 23 Stunden nicht mehr als 1000 Pokemon fangen und nicht mehr als 2000 Pokestops benutzen darfst
+Außerdem gibt es einen IP-Bann bei dem dir weder Pokemon noch Pokestops angezeigt werden. Um den Bann aufzulösen, musst du deinen Router neu starten, sofern du eine dynamische IP-Adresse besitzt. Falls ihr keine dynamische IP besitzt könnt ihr einen Proxy oder VPN client dazu benutzen den Bann zu umgehen. Natürlich könnt ihr auch einfach warten bis eure IP wieder funktioniert.
 
 
 
-***Q : Mapzen valhalla API/Google direction key is empty?***  
-A : Make sure that you already have one Mapzen Valhalla/Google direction key. You can create it [**Here**](https://mapzen.com/developers/sign_in) for Valhalla and [**Here**](https://developers.google.com/maps/documentation/directions/) for Google. Create Turn by turn key for Valhalla. After the key has been created it can be inserted into the corresponding area shown here. 
+***Q : Wo finde ich den Mapzen API/Google API Schlüssel?***  
+A : Falls ihr bereits einen Schlüssel erstellt habt, könnt ihr den Mapzen API Schlüssel [**hier**](https://mapzen.com/developers/sign_in) und euren Google API Schlüssel [**hier**](https://developers.google.com/maps/documentation/directions/) finden. Habt ihr leider noch keinen Schlüssel erstellt euch bitte einen. Hier findet ihr eine detailierte Anleitung zur Erstellung des [**Google Schlüssels**](https://github.com/Lunat1q/Catchem-PoGo/wiki/Google-Directions-API-(Deutsch)) bzw. des [**Mapzen Schlüssels**](https://github.com/Lunat1q/Catchem-PoGo/wiki/Mapzen-(Deutsch)).
 
 
 
