@@ -32,3 +32,4 @@
  * **[Bienvenue](https://github.com/Lunat1q/Catchem-PoGo/wiki/Bienvenue%5Bfr%5D)**
  * **[Caractéristiques](https://github.com/Lunat1q/Catchem-PoGo/wiki/Caracteristiques)**
  * **[Guide d'installation](https://github.com/Lunat1q/Catchem-PoGo/wiki/Guide-Installation)**
+* [Installer Catchem](https://github.com/Lunat1q/Catchem-PoGo/wiki/Installation)
